@@ -1,4 +1,5 @@
 # Welcome to the QuagmiR wiki!
 
 ## Manual
-### QuagmiR options
+### QuagmiR motif file
+### QuagmiR configuration
