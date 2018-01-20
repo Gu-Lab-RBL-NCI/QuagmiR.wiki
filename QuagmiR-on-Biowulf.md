@@ -1,5 +1,5 @@
-### Install QuagmiR on Biowulf
-
+### Install QuagmiR on [Biowulf](https://hpc.nih.gov/docs/userguide.html#ack)
+Use `ssh biowulf.nih.gov` to connect from the terminal command line to [Biowulf](https://hpc.nih.gov/docs/userguide.html#ack)
 
 ### Pre-run a QuagmiR job on Biowulf
 1. Load fastq file on the data folder
