@@ -1,5 +1,5 @@
 Configuration of QuagmiR runs is specified under the `config.yaml` file.
-### FILTERING
+## FILTERING
 Reads pulled based on the `miRNA_motif` are further filtered to be considered under `>miRNA_name` based on their sequence similarity to `miRNA_consensus_sequence`. This comparison take place on the nucleotide that precede and follow the `miRNA_motif`. 
 
 It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, being the 3' end much more diverse due to trimmiming and tailoring events. In order to capture this biological diversity, while preserving an accurate mapping of the reads, an independent 5' and 3' filtering parameter has been set in place. The sequence similarity is calculated using the [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance). Distances used for insertions, deletions and transversions, can be further customized if necessary under `# DISTANCE METRIC`, although by default any change is set to `1`.
@@ -18,7 +18,7 @@ min_read: 9 # to be set to -1 to switch off min_read filtering
   ```
 
 
-### DISPLAY
+## DISPLAY
 This section allow the user to decide on the generation of various output reports:
 
 **Summary of global outputs `isomir.tsv`**
