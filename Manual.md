@@ -23,6 +23,8 @@ In order to increase the sensitivity to RNA editing events that may happen in th
 | D | A or G or T |
 | H | A or C or T |
 | V | A or C or G |
-| N | any base |	
-	
+| N | any base |
+
+To use them, we have to specify in `config.yaml` file the option `ambiguous_letters: True`. Running QuagmiR on this mode increases its run time. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file.
+
 ### 2. QuagmiR configuration
