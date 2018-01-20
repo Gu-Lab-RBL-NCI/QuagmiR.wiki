@@ -33,7 +33,7 @@ Configuration of QuagmiR runs is specified under the `config.yaml` file.
 ### FILTERING
 Reads pulled based on the `miRNA_motif` are further filtered to be considered under `>miRNA_name` based on their sequence similarity to `miRNA_consensus_sequence`. This comparison take place on the nucleotide that precede and follow the `miRNA_motif`. 
 
-It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, being the 3' end much more diverse due to trimmiming and tailoring events. In order to capture this biological diversity, while preserving an accurate mapping of the reads, an independent 5' and 3' filtering parameter has been set in place. The sequence similarity is calculated using the [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance). This parameter can be further customized if necessary under `# DISTANCE METRIC`, although by default any change is set to `1`.
+It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, being the 3' end much more diverse due to trimmiming and tailoring events. In order to capture this biological diversity, while preserving an accurate mapping of the reads, an independent 5' and 3' filtering parameter has been set in place. The sequence similarity is calculated using the [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance). Distances used for insertions, deletions and transversions, can be further customized if necessary under `# DISTANCE METRIC`, although by default any change is set to `1`.
 ```
 edit_distance_3p: 3 # to be set to -1 to switch off 3p filtering
 edit_distance_5p: 2 # to be set to -1 to switch off 5p filtering
@@ -48,9 +48,36 @@ Similarly, we can define with `min_read` the minimal number of counts that a giv
 min_read: 9 # to be set to -1 to switch off min_read filtering
   ```
 
+
+### DISPLAY
+This section allow the user to decide on the generation of various output reports:
+
+**Summary of outputs `isomir.tsv`**
+```
+display_summary: True
+```
+**Detailed sequence of the isomiR sequences `sequence_info.tsv`**
+```
+display_sequence_info: True
+```
+```
+display_nucleotide_dist: True
+```
+```
+display_group_output: True
+```
+```
+display_expression: True
+```
+```
+display_distance_metric: True
+```
+
+
+
+
 ### CUSTOMIZED DISTANCE METRICS
  ```
-# DISTANCE METRIC
 deletion_score: 1
 insertion_score: 1
 substitution_AG: 1 # transition
