@@ -49,7 +49,7 @@ display_expression: True
 _Note that the use of CPM is generally preferred given the relative similarity in size of mature miRNA._
 
 
-### **Display distance metric on the reports**
+**Display distance metric on the reports**
 ```
 display_distance_metric: True
 ```
