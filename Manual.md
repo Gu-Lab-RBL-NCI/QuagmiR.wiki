@@ -13,8 +13,20 @@ In order to increase the sensitivity to RNA editing events that may happen in th
 
 |Nucleotide code | Bases           |
 | -------------  |:-------------:| 
-| col 3 is       | right-aligned |
-| col 2 is       | centered      |
-| zebra stripes  | are neat      |
+| R       | A or G |
+| Y       | C or T |
+| S  | G or C     |
+
+	
+	
+	
+W	A or T
+K	G or T
+M	A or C
+B	C or G or T
+D	A or G or T
+H	A or C or T
+V	A or C or G
+N	any base
 
 ### 2. QuagmiR configuration
