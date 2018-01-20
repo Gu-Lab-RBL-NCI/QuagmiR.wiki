@@ -31,7 +31,9 @@ To use them, we have to specify in `config.yaml` file the option `ambiguous_lett
 
 Configuration of QuagmiR runs is specified under the `config.yaml` file.
 ### FILTERING
-Reads pulled based on the `miRNA_motif` are further filtered to be considered under `>miRNA_name` based on their sequence similarity to `miRNA_consensus_sequence`. It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, being the 3' end much more diverse due to trimmiming and tailoring events. In order to capture this biological diversity, while preserving an accurate mapping of the reads, a two factor parameter has been set in place.
+Reads pulled based on the `miRNA_motif` are further filtered to be considered under `>miRNA_name` based on their sequence similarity to `miRNA_consensus_sequence`. This comparison take place on the nucleotide that precede and follow the `miRNA_motif`. 
+
+It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, being the 3' end much more diverse due to trimmiming and tailoring events. In order to capture this biological diversity, while preserving an accurate mapping of the reads, an independent 5' and 3' filtering parameter has been set in place.
 ```
 edit_distance_3p: 3 # to be set to -1 to switch off 3p filtering
 edit_distance_5p: 2 # to be set to -1 to switch off 5p filtering
