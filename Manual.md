@@ -31,11 +31,12 @@ To use them, we have to specify in `config.yaml` file the option `ambiguous_lett
 
 Configuration of QuagmiR runs is specified under the `config.yaml` file.
 ### FILTERING
-We can define with `min_ratio` the minimal percentage that a given isomiR requires to be  considered in the sequence report `isomir.sequence_info.tsv`  
+We can define with `min_ratio` the minimal percentage that a given isomiR requires to be  considered in the sequence report `isomir.sequence_info.tsv`. 
  ```
 min_ratio: .1 # to be set to -1 to switch off min_ratio filtering
   ```
 
+Similarly, we can define with `min_read` the minimal number of counts that a given isomiR requires to be  considered in the sequence report `isomir.sequence_info.tsv`. 
  ```
 min_read: 9 # to be set to -1 to switch off min_read filtering
   ```
