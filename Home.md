@@ -1,5 +1,5 @@
 # Welcome to the QuagmiR wiki!
 
 ## Manual
-1. QuagmiR motif file
-2. QuagmiR configuration
+## QuagmiR on the Cancer Genomics Cloud
+## QuagmiR on Biowulf
