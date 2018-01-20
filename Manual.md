@@ -52,29 +52,38 @@ min_read: 9 # to be set to -1 to switch off min_read filtering
 ### DISPLAY
 This section allow the user to decide on the generation of various output reports:
 
-**Summary of outputs `isomir.tsv`**
+**Summary of global outputs `isomir.tsv`**
 ```
 display_summary: True
 ```
+
 **Detailed sequence of the isomiR sequences `sequence_info.tsv`**
 ```
 display_sequence_info: True
 ```
+
+**Detailed report on nucleotide composition by position `nucleotide_dist.tsv`**
 ```
 display_nucleotide_dist: True
 ```
+_Note that this report only provides information for nucleotides beyond the `miRNA_motif`_
+
+**Combined summary of global outputs `isomir.tsv`** found under `group_results`**
 ```
 display_group_output: True
 ```
+
+**Display of counts per million (CPM) and reads per kilobase per million reads (RPKM) on the reports**
 ```
 display_expression: True
 ```
+_Note that the use of CPM is generally preferred given the relative similarity in size of mature miRNA._
+
+
+**Display distance metric on the reports**
 ```
 display_distance_metric: True
 ```
-
-
-
 
 ### CUSTOMIZED DISTANCE METRICS
  ```
