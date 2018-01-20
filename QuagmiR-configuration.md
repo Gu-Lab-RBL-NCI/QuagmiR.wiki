@@ -54,8 +54,8 @@ _Note that the use of CPM is generally preferred given the relative similarity i
 display_distance_metric: True
 ```
 
-# AMBIGUOUS LETTERS
-In order to increase the sensitivity to RNA editing events that may happen in the miRNA, the miRNA_motif allow the usage of ambiguous nucleotides by `ambiguous_letters: True`. Further details of this feature can be found under [[the motif section|QuagmiR-motif-file]]
+## AMBIGUOUS LETTERS
+In order to increase the sensitivity to RNA editing events that may happen in the miRNA, the miRNA_motif allow the usage of ambiguous nucleotides by `ambiguous_letters: True`. Further details of this feature can be found under [[the motif section|QuagmiR-motif-file]]. _Note that running QuagmiR on this mode increases its run time. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file._
 
 ## DESTRUCTIVE MOTIF PULL
 destructive_motif_pull: False
