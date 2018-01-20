@@ -33,7 +33,7 @@ Configuration of QuagmiR runs is specified under the `config.yaml` file.
 ### FILTERING
 Reads pulled based on the `miRNA_motif` are further filtered to be considered under `>miRNA_name` based on their sequence similarity to `miRNA_consensus_sequence`. This comparison take place on the nucleotide that precede and follow the `miRNA_motif`. 
 
-It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, being the 3' end much more diverse due to trimmiming and tailoring events. In order to capture this biological diversity, while preserving an accurate mapping of the reads, an independent 5' and 3' filtering parameter has been set in place. The sequence similarity is calculated using the [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance).
+It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, being the 3' end much more diverse due to trimmiming and tailoring events. In order to capture this biological diversity, while preserving an accurate mapping of the reads, an independent 5' and 3' filtering parameter has been set in place. The sequence similarity is calculated using the [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance). This parameter can be further customized if necessary under `# DISTANCE METRIC`.
 ```
 edit_distance_3p: 3 # to be set to -1 to switch off 3p filtering
 edit_distance_5p: 2 # to be set to -1 to switch off 5p filtering
@@ -47,3 +47,22 @@ Similarly, we can define with `min_read` the minimal number of counts that a giv
  ```
 min_read: 9 # to be set to -1 to switch off min_read filtering
   ```
+
+### CUSTOMIZED DISTANCE METRICS
+ ```
+# DISTANCE METRIC
+deletion_score: 1
+insertion_score: 1
+substitution_AG: 1 # transition
+substitution_GA: 1 # transition
+substitution_CT: 1 # transition
+substitution_TC: 1 # transition
+substitution_AT: 1 # transversion
+substitution_TA: 1 # transversion
+substitution_AC: 1 # transversion
+substitution_CA: 1 # transversion
+substitution_GC: 1 # transversion
+substitution_CG: 1 # transversion
+substitution_GT: 1 # transversion
+substitution_TG: 1 # transversion
+```
