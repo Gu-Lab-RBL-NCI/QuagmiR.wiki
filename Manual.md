@@ -28,3 +28,14 @@ In order to increase the sensitivity to RNA editing events that may happen in th
 To use them, we have to specify in `config.yaml` file the option `ambiguous_letters: True`. Running QuagmiR on this mode increases its run time. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file.
 
 ### 2. QuagmiR configuration
+
+Configuration of QuagmiR runs is specified under the `config.yaml` file.
+### FILTERING
+We can define with `min_ratio` the minimal percentage that a given isomiR requires to be  considered in the sequence report `isomir.sequence_info.tsv`  
+ ```
+min_ratio: .1 # to be set to -1 to switch off min_ratio filtering
+  ```
+
+ ```
+min_read: 9 # to be set to -1 to switch off min_read filtering
+  ```
