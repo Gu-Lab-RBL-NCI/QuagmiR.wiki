@@ -2,10 +2,10 @@
 Use `ssh biowulf.nih.gov` to connect from the terminal command line to [Biowulf](https://hpc.nih.gov/docs/userguide.html#ack)
 
 ### Installation of QuagmiR on Biowulf
-a. Download repository `git clone https://github.com/Gu-Lab-RBL-NCI/QuagmiR`
-b. Go to the repository `cd QuagmiR/`
-c. Activate Anaconda Module `module load Anaconda`
-d. Activate environment dependencies `conda env create -f environment.yml`
+* a. Download repository `git clone https://github.com/Gu-Lab-RBL-NCI/QuagmiR`
+* b. Go to the repository `cd QuagmiR/`
+* c. Activate Anaconda Module `module load Anaconda`
+* d. Activate environment dependencies `conda env create -f environment.yml`
 
 ### Pre-run a QuagmiR job on Biowulf
 1. Load fastq file on the data folder
