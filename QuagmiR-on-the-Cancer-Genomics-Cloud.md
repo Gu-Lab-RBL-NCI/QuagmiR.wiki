@@ -1,8 +1,8 @@
 1. Create a CGC user
 2. [Create a Project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
 3. Upload files or select them from TCGA repository
-a) [Data uploading (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
-b) [Browse and select data](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
+* [Data uploading (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
+* [Browse and select data](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
 
 4-search for tool in public app
 5-select project
