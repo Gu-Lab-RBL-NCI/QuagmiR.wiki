@@ -1,9 +1,9 @@
 ### Get an account on CGC and data selection
 1. [Create a CGC user](https://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc)
 2. [Create a Project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
-3. Get files or select them from TCGA repository
-* [Data uploading (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
-* [Browse and select data](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
+3. Import 
+* [Upload your own data (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
+* [Browse and select data from TCGA repository](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
 
 ### Get QuagmiR from the Public Apps Repository
 
