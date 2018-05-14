@@ -1,18 +1,24 @@
 ### Get an account on CGC and data selection
 1. [Create a CGC user](https://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc)
 2. [Create a Project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
-3. Import 
+3. Import the data to your project
 * [Upload your own data (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
 * [Browse and select data from TCGA repository](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
 
 ### Get QuagmiR from the Public Apps Repository
+4. Add QuagmiR app to your project
+* Click on Tab Apps in your Project
+* Click on "+ Add app"
+* Browse for "QuagmiR" and copy to your project
 
-7-select reference: search in public reference for the name of the human consensus sequence or explain the file has to be upload to your project first.
-8-run
+### Get Motif Reference file
+5. Add Motif Reference file to your project
+* [Upload your own motif reference file (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
+* Browse for `motif_list_hsa.fa` under "Public Reference Files" on the tab "Files"
+
 ### Prepare a QuagmiR task on the [Cancer Genomics Cloud](https://cgc.sbgenomics.com/)
-1. Select fastq file/s on your project
-2. Load your local computer the `motif-consensus.fa` file with the [uploader](https://docs.cancergenomicscloud.org/docs/upload-via-the-cgc-uploader)
-3. Edit the configuration of the run if necessary
+6. Select fastq file/s from your project
+7. Edit the [configuration](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-configuration) of the run if necessary
  
 ### Run QuagmiR task on the [Cancer Genomics Cloud](https://cgc.sbgenomics.com/)
 5. Click on `Run` 
