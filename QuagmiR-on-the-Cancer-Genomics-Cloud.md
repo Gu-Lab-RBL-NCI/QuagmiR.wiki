@@ -1,4 +1,4 @@
-### Get an account on CGC and data selection
+### Get an account on [Cancer Genomics Cloud](https://cgc.sbgenomics.com/) and data selection
 1. [Create a CGC user](https://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc)
 2. [Create a Project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
 3. Import the data to your project
@@ -8,17 +8,17 @@
 ### Get QuagmiR from the Public Apps Repository
 4. Add QuagmiR app to your project
 * Click on Tab Apps in your Project
-* Click on "+ Add app"
-* Browse for "QuagmiR" and copy to your project
+* Click on `+ Add app`
+* Browse for `QuagmiR` and copy to your project
 
 ### Get Motif Reference file
 5. Add Motif Reference file to your project
 * [Upload your own motif reference file (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
-* Browse for `motif_list_hsa.fa` under "Public Reference Files" on the tab "Files"
+* Browse for `motif_list_hsa.fa` under `Public Reference Files` on the tab `Files`
 
-### Prepare a QuagmiR task on the [Cancer Genomics Cloud](https://cgc.sbgenomics.com/)
+### Prepare a QuagmiR task on the Cancer Genomics Cloud
 6. Select fastq file/s from your project
 7. Edit the [configuration](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-configuration) of the run if necessary
  
-### Run QuagmiR task on the [Cancer Genomics Cloud](https://cgc.sbgenomics.com/)
-5. Click on `Run` 
+### Run QuagmiR task on the Cancer Genomics Cloud
+8. Click on `Run` 
