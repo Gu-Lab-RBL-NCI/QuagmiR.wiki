@@ -2,13 +2,13 @@ Configuration of QuagmiR runs is specified under the `config.yaml` file.
 ## FILTERING
 Reads pulled based on the `miRNA_motif` are further filtered to be considered under `>miRNA_name` based on their sequence similarity to `miRNA_consensus_sequence`. This comparison take place on the nucleotide that precede and follow the `miRNA_motif`. 
 
-It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, being the 3' end much more diverse due to trimmiming and tailoring events. In order to capture this biological diversity, while preserving an accurate mapping of the reads, an independent 5' and 3' filtering parameter has been set in place. The sequence similarity is calculated using the [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance). Distances used for insertions, deletions and transversions, can be further customized if necessary under `# DISTANCE METRIC`, although by default any change is set to `1`.
+It is well known that isomiRs present an asymmetrical distribution of the sequence heterogeneity, due to trimming and tailoring events occuring disproportionately on the 3' end. In order to capture this biological diversity while also preserving an accurate mapping of the reads, an independent 5' and 3' filtering parameter is included. The sequence similarity is calculated using the [Levenshtein distance](https://en.wikipedia.org/wiki/Levenshtein_distance). Distances used for insertions, deletions, and transversions, can be further customized if necessary under `# DISTANCE METRIC`, although by default any change is set to `1`.
 ```
 edit_distance_3p: 3 # to be set to -1 to switch off 3p filtering
 edit_distance_5p: 2 # to be set to -1 to switch off 5p filtering
  ```
 
-We can define with `min_ratio` the minimal percentage that a given isomiR requires to be  considered in the sequence report `isomir.sequence_info.tsv`. 
+We can define with `min_ratio` the minimal percentage that a given isomiR requires to be considered in the sequence report `isomir.sequence_info.tsv`. 
  ```
 min_ratio: .1 # to be set to -1 to switch off min_ratio filtering
   ```
@@ -55,7 +55,7 @@ display_distance_metric: True
 ```
 
 ## AMBIGUOUS LETTERS
-In order to increase the sensitivity to RNA editing events that may happen in the miRNA, the miRNA_motif allow the usage of ambiguous nucleotides by `ambiguous_letters: True`. Further details of this feature can be found under [[the motif section|QuagmiR-motif-file]]. _Note that running QuagmiR on this mode increases its run time. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file._
+In order to increase the sensitivity to RNA editing events that may happen in the miRNA, the miRNA_motif allow the usage of ambiguous nucleotides by `ambiguous_letters: True`. Further details of this feature can be found under [[the motif section|QuagmiR-motif-file]]. _Note that running QuagmiR on this mode increases its runtime. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file._
 
 ## DESTRUCTIVE MOTIF PULL
 destructive_motif_pull: False
