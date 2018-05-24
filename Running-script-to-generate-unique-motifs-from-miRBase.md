@@ -14,3 +14,5 @@ Generates unique motifs for miRNA of all species while taking into account indis
 * `motif_list_species_mirbase_22.fa` records all found unique motifs in fasta format
 * `species-miRBase22.tsv` records indistinguishable miRNA (dupli-miRNA), paralogs, all generated miRNA IDs, motifs, and miRBase data
 * `motif_coverage.tsv` records the percent of miRNA for which a unique motif was found
+### Compiled motif list
+* A list unique miRNA motifs for organisms reported in miRBase22 can be found here[https://github.com/Gu-Lab-RBL-NCI/QuagmiR/tree/master/Motifs].
