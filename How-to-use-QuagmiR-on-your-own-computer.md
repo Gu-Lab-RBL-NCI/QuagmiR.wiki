@@ -67,19 +67,17 @@ A python-based miRNA sequencing pipeline for isomiR quantification and analysis
 Run the commands ```git reset --hard``` and ```git pull```.
 
 ## Additional information
-Quagmir skips any reads that it considers not to be an isomir of the miRNA, even
-if the reads are pulled in by the motif of the miRNA. These skipped reads are
-reported in the run log in the logs/ folder.
+Quagmir skips any read not regarded as an isomir of the miRNA to which it was matched. Skipped reads are reported in the run log found in the logs folder.
 
 Currently, Quagmir by default skips reads that:
 
-(1) Have none-templating trimming and tailing combinations on the 5' end
+(1) Have non-templated trimming and tailing combinations on the 5' end
 
-**Biologically, 5' modifications are very rare/non-existent. This removes reads
-that supposedly have these modifications. Keeps isomirs that are a result of
-imprecise cleavage. False positive: Also keeps potentially 'fake' isomirs that
-have non-templating modifications beyond the extent of the provided consensus
-mirna.**
+**Biologically, 5' modifications are very rare/non-existent. QuagmiR removes reads
+that supposedly have these modifications while keeping reads that are a result of an
+imprecise cleavage. However, QuagmiR keeps potentially 'fake' (false positive) isomirs that
+have non-templated modifications beyond the extent of the provided consensus
+miRNA.**
 
 (2) Have a mutation 3nt from the consensus end (shares rest of end)
 
@@ -93,9 +91,9 @@ Quagmir also has an optional flag (off by default) to skip reads that:
 **Biologically, a read can only belong to one miRNA**
 
 ## Notes
-The step of collapsing sample files takes the longest time, but once the samples are collapsed, and you need to re-run the pipeline, the pipeline will automatically start from the collapsed files and take a far shorter amount of time.
+Collapsing the sample fastq files has the longest runtime. But once the samples are collapsed, rerunning the pipeline will be much faster as the files will not be recollapsed.
 
-To save time you may consider to skip distance metric (weighted-levenstein distance) which is calculated on group results.
+To save time you may consider excluding the distance metric (weighted-levenstein distance) which is calculated on group results.
 
 Output will be a **sample.fastq.results.txt** file for each sample in the **results/** folder and grouped results if multiple files are provided. All resulting files are in tabular (TSV) format.
 
