@@ -11,6 +11,6 @@ Generates unique motifs for miRNA of all species while taking into account indis
 4. Run script
 
 ### Output
-* `motif_list_species_mirbase_22.fa` contains all found unique motifs in fasta format
+* `motif_list_species_mirbase_22.fa` records all found unique motifs in fasta format
 * `species-miRBase22.tsv` records indistinguishable miRNA (dupli-miRNA), paralogs, all generated miRNA IDs, motifs, and miRBase data
-* `motif_coverage.tsv` documents percent of miRNA for which a unique motif was found
+* `motif_coverage.tsv` records the percent of miRNA for which a unique motif was found
