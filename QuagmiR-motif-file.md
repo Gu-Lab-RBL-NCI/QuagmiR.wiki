@@ -6,9 +6,9 @@ The `motif-consensus.fa` file will have the following structure:
   >hsa-miR-21-5p       TTATCAGACTGAT
   TAGCTTATCAGACTGATGTTGA
   ```
-where `miRNA_motif` will be the unique n-mer sequence that characterizes the uniquely the miRNA, and `miRNA_consensus_sequence` the canonical sequence of the miRNA we are comparing all isomiRs it to.
+where `miRNA_motif` will be the unique n-mer sequence that characterizes the uniquely the miRNA, and `miRNA_consensus_sequence` the canonical sequence of the miRNA we are comparing all isomiR to.
 
-In order to increase the sensitivity to RNA editing events that may happen in the miRNA, the `miRNA_motif` allow the usage of [ambiguous nucleotides](https://genomevolution.org/wiki/index.php/Ambiguous_nucleotide).
+In order to increase sensitivity to RNA editing events that may impact the miRNA sequence, the `miRNA_motif` takes into account the inclusion of [ambiguous nucleotides](https://genomevolution.org/wiki/index.php/Ambiguous_nucleotide).
 
 |Code|Bases|
 | -------------  |:-------------:| 
@@ -24,4 +24,4 @@ In order to increase the sensitivity to RNA editing events that may happen in th
 | V | A or C or G |
 | N | any base |
 
-To use them, we have to specify in `config.yaml` file the option `ambiguous_letters: True`. Running QuagmiR on this mode increases its run time. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file.
+To activate this option, change the option `ambiguous_letters` to `True` in the `config.yaml` file. Running QuagmiR on this mode increases its runtime. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file.
