@@ -25,3 +25,5 @@ In order to increase sensitivity to RNA editing events that may impact the miRNA
 | N | any base |
 
 To activate this option, change the option `ambiguous_letters` to `True` in the `config.yaml` file. Running QuagmiR on this mode increases its runtime. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file.
+
+[See on how to design unique motifs from miRBase entries](Running-script-to-generate-unique-motifs-from-miRBase)
