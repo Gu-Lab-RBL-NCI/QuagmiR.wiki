@@ -2,7 +2,7 @@ Generates unique motifs for miRNA of all species while taking into account indis
 
 ### Dependencies
 1. Download miRNA.xls.gz or miRNA.xls.zip from [miRBase](ftp://mirbase.org/pub/mirbase/CURRENT/) and unzip file
-2. Locate script: /Motifs/reports/getUniqueMirbaseMotif.R
+2. Locate script: [/Motifs/reports/getUniqueMirbaseMotif.R](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/blob/master/Motifs/reports/getUniqueMirbaseMotif.R)
 
 ### Setup
 1. Change `base_path` variable to directory where downloaded miRBase file is located (e.g. '/Users/doejohn/Documents/motifs/')
