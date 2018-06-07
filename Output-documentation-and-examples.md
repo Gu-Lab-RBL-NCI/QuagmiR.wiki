@@ -1,3 +1,5 @@
+![QuagmiR steps](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/steps.png)
+
 QuagmiR is a novel algorithm for isomiR analysis. Each miRNA sequence is divided into three regions: 5’ part, 3’ part and a central region. The latter is unique to each miRNA and will be termed as the “motif” ([see more](QuagmiR-motif-file)). Reads matching a certain motif are as considered potential isomiRs for the corresponding miRNA (Step 1. Motif pull).
 
 ![QuagmiR algorithm](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/algorithm.png)
