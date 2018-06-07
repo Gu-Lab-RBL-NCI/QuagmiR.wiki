@@ -1,3 +1,5 @@
+![QuagmiR algorithm](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/algorithm.png)
+
 ### Intermediate data
 `file.collapsed` are generated on the first step of analysis and stored under the `collapsed` folder. They contain the list of all 
 
