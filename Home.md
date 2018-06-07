@@ -1,5 +1,7 @@
 # Welcome to the QuagmiR wiki!
 
+![QuagmiR steps](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/steps.png)
+
 ### [[How to use QuagmiR on your own computer|How-to-use-QuagmiR-on-your-own-computer]]
 ### [[Manual|Manual]]
 ### [[Output documentation and examples|Output-documentation-and-examples]]
