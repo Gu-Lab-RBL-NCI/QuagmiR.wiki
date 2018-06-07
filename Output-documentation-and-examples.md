@@ -5,6 +5,7 @@ QuagmiR is a novel algorithm for isomiR analysis. Each miRNA sequence is divided
 The potential isomiR reads are further [filtered](QuagmiR-configuration#filtering) according to the nucleotides that precede and follow the motif (5’ part and 3’ part, respectively) (Step 2. Filtering). The sequence pairwise similarity between a read and the reference miRNA is calculated using the [Levenshtein distances](https://en.wikipedia.org/wiki/Levenshtein_distance) - the number of deletions, insertions, or substitutions required to transform one string into the other.
 
 ```
+Example of Levenshtein distances
 Reference sequence: TAGC
 Seq.1 TAGC dist=0
 Seq.2 TACC dist=1
@@ -13,7 +14,7 @@ Seq.4 TAGC dist=0
 Seq.5  AGC dist=1
  ```
 
-The penalty of any change may be [fine-tuned](QuagmiR-configuration#customized-distance-metrics), although the default value is 1. The filtering parameters for the 5' and 3' regions may be set independently to capture the asymmetrical distribution of the sequence heterogeneity. By this approach, users can customize the mapping process to focus on particular types of isomiRs. For example, 3’ isomiRs can be specifically targeted by setting the 5’ distance to 0 and leaving the 3’ distance open to any value (set to -1). 
+The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#customized-distance-metrics), although the default value is 1. The filtering parameters for the 5' and 3' regions may be set independently to capture the asymmetrical distribution of the sequence heterogeneity. By this approach, users can customize the mapping process to focus on particular types of isomiRs. For example, 3’ isomiRs can be specifically targeted by setting the 5’ distance to 0 and leaving the 3’ distance open to any value (set to -1).
 
 ### Intermediate data
 `file.collapsed` are generated on the first step of analysis and stored under the `collapsed` folder. They contain the list of all 
