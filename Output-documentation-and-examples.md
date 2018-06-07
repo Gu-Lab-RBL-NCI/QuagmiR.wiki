@@ -1,4 +1,4 @@
-QuagmiR is a novel algorithm for isomiR analysis. Each miRNA sequence is divided into three regions: 5’ part, 3’ part and a central region. The latter is unique to each miRNA and will be termed as the “motif”. Many miRNA families such as miR-148a and miR-148b only differ from each other by a single nucleotide. Nonetheless, a set of 13mer motifs are able to distinguish close to 95% of miRNA sequences. With additional motifs of longer length, we uniquely identified every miRNA reported in miRBase (Kozomara and Griffiths-Jones, 2014). Reads matching a certain motif were considered potential isomiRs for the corresponding miRNA.
+QuagmiR is a novel algorithm for isomiR analysis. Each miRNA sequence is divided into three regions: 5’ part, 3’ part and a central region. The latter is unique to each miRNA and will be termed as the “motif” ([see more](QuagmiR-motif-file)). Reads matching a certain motif were considered potential isomiRs for the corresponding miRNA.
 
 ![QuagmiR algorithm](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/algorithm.png)
 
