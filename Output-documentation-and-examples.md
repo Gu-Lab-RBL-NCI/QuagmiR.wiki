@@ -1,5 +1,3 @@
-![QuagmiR steps](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/steps.png)
-
 QuagmiR is a novel algorithm for isomiR analysis. Each miRNA sequence is divided into three regions: 5’ part, 3’ part and a central region. The latter is unique to each miRNA and will be termed as the “motif” ([see more](QuagmiR-motif-file)). Reads matching a certain motif are as considered potential isomiRs for the corresponding miRNA (Step 1. Motif pull).
 
 ![QuagmiR algorithm](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/algorithm.png)
@@ -19,7 +17,7 @@ Seq.5  AGC dist=1
 The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#customized-distance-metrics), although the default value is 1. The filtering parameters for the 5' and 3' regions may be set independently to capture the asymmetrical distribution of the sequence heterogeneity. By this approach, users can customize the mapping process to focus on particular types of isomiRs. For example, 3’ isomiRs can be specifically targeted by setting the 5’ distance to 0 and leaving the 3’ distance open to any value (set to -1).
 
 ### Intermediate data
-`file.collapsed` are generated on the first step of analysis and stored under the `collapsed` folder. They contain the list of all 
+`file.collapsed` are generated on the first step of analysis and stored under the `collapsed` folder. They contain the list of all sequences reported on the fastq file and the number of counts for each of them.
 
 
 ### Nucleotide composition at base-pair level `file.isomir.nucleotide_dist.tsv`
