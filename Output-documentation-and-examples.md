@@ -18,6 +18,7 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
 
 ### Intermediate data
 `file.collapsed` are generated on the first step of analysis and stored under the `collapsed` folder. They contain the list of all sequences reported on the fastq file and the number of counts for each of them.
+![Collapsed file reads example](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/collapsed.png)
 
 
 ### Nucleotide composition at base-pair level `file.isomir.nucleotide_dist.tsv`
