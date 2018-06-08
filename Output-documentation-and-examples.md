@@ -132,6 +132,8 @@ mir-9-5p	27	0.0577	0.1731	0.1731	0.5962	0.0	52
 mir-9-5p	28	0.16	0.04	0.28	0.52	0.0	25
 mir-9-5p	29	0.1667	0.0	0.1667	0.6667	0.0	12
  ```
+_Example on how the nucleotide composition at base-pair level can be represented._
+[Example miR-9-5p nucleotides](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/miR-9-5p.png)
 
 ### Group results 
 The `group_results` allows the user to aggregate results from multiple samples into a single report file. By default the name of this aggregated file is set to `cohort1`.
