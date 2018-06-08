@@ -18,6 +18,7 @@
 5. Add Motif Reference file to your project
 * [Upload your own motif reference file](QuagmiR-motif-file)
 * Browse for `motif_list_hsa.fa` under `Public Reference Files` on the tab `Files`
+![Public Reference File](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/public-ref.png)
 
 ### Prepare a QuagmiR task on the Cancer Genomics Cloud
 6. Select fastq file/s from your project
