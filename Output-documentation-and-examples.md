@@ -116,4 +116,12 @@ mir-9-5p	28	0.16	0.04	0.28	0.52	0.0	25
 mir-9-5p	29	0.1667	0.0	0.1667	0.6667	0.0	12
  ```
 
-### Group results `group_results`
+### Group results 
+The `group_results` allows the user to aggregate results from multiple samples into a single report file. By default the name of this aggregated file is set to `cohort1`.
+
+An examples of this aggregate format looks as follows:
+ ```
+SAMPLE	MIRNA	MOTIF	CONSENSUS	TOTAL_READS	TOTAL_ISOMIRS	FIDELITY_5P	A_TAILING	C_TAILING	G_TAILING	T_TAILING	SEQUENCE_TRIMMING_ONLY	SEQUENCE_TRIMMING	SEQUENCE_TAILING_ONLY	SEQUENCE_TAILING	SEQUENCE_TRIMMING_AND_TAILING	TOTAL_READS_IN_SAMPLE
+sample1.fastq	mir-9-5p	GGTTATCTAG	TCTTTGGTTATCTAGCTGTATGA	16401	502	1.8017	8.7	5.28	59.6	26.42	8.13	18.05	57.75	67.67	9.92	744379
+sample1.fastq	mir-9-3p	GCTAGATAAC	ATAAAGCTAGATAACCGAAAGT	1321	85	0.1234	16.26	28.53	35.58	19.63	24.21	41.19	1.63	18.61	16.98	744379
+ ```
