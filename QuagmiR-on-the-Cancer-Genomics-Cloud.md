@@ -27,3 +27,6 @@
  
 ### Run QuagmiR task on the Cancer Genomics Cloud
 8. Click on `Run` 
+
+# QuagmiR workflows on the Cancer Genomics Cloud
+Cancer Genomics Cloud allow the creation of workflows combining different bioinformatic tools ([see more](https://docs.cancergenomicscloud.org/docs/create-a-workflow)).
