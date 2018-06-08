@@ -19,7 +19,7 @@ min_read: 9 # to be set to -1 to switch off min_read filtering
 
 
 ## DISPLAY
-This section allow the user to decide on the generation of various output reports:
+This section allow the user to decide whether or not to generate various output reports:
 
 **Summary of global outputs `isomir.tsv`**
 ```
