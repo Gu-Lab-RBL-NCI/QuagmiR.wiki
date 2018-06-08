@@ -33,7 +33,24 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
  ```
 In this example we can see some of the reads pulled with a motif against `miR-9`.
 
-### Isomir summary `file.isomir.tsv`
+### Isomir summary 
+The report `file.isomir.tsv` provides the user with a comprehensive list of the isomiRs detected for each reference miRNA. The descriptor provided are the following:
+* `MIRNA`
+* `MOTIF`
+* `CONSENSUS`
+* `TOTAL_READS`
+* `TOTAL_ISOMIRS`
+* `FIDELITY_5P`
+* `A_TAILING`
+* `C_TAILING`
+* `G_TAILING`
+* `T_TAILING`
+* `SEQUENCE_TRIMMING_ONLY`
+* `SEQUENCE_TRIMMING`
+* `SEQUENCE_TAILING_ONLY`
+* `SEQUENCE_TAILING`
+* `SEQUENCE_TRIMMING_AND_TAILING`
+* `TOTAL_READS_IN_SAMPLE`
 
  ```
 MIRNA	MOTIF	CONSENSUS	TOTAL_READS	TOTAL_ISOMIRS	FIDELITY_5P	A_TAILING	C_TAILING	G_TAILING	T_TAILING	SEQUENCE_TRIMMING_ONLY	SEQUENCE_TRIMMING	SEQUENCE_TAILING_ONLY	SEQUENCE_TAILING	SEQUENCE_TRIMMING_AND_TAILING	TOTAL_READS_IN_SAMPLE
@@ -43,7 +60,7 @@ mir-9-3p	GCTAGATAAC	ATAAAGCTAGATAACCGAAAGT	1321	85	0.1234	16.26	28.53	35.58	19.6
 
 
 ### Isomir descriptors 
-The report`file.isomir.sequence_info.tsv`provides the user a tabulated description of all the isomiRs detected in a sample and their isomiR features.
+The report `file.isomir.sequence_info.tsv`provides the user a tabulated description of all the isomiRs detected in a sample and their isomiR features.
  * `MIRNA ` name of the sequence motif that pulled that read
  *  `SEQUENCE ` sequence of that pulled read
  * `LEN_READ ` length (nucleotides) of that pulled read
@@ -119,7 +136,7 @@ mir-9-5p	29	0.1667	0.0	0.1667	0.6667	0.0	12
 ### Group results 
 The `group_results` allows the user to aggregate results from multiple samples into a single report file. By default the name of this aggregated file is set to `cohort1`.
 
-An examples of this aggregate format looks as follows:
+An example of this aggregate format looks as follows:
  ```
 SAMPLE	MIRNA	MOTIF	CONSENSUS	TOTAL_READS	TOTAL_ISOMIRS	FIDELITY_5P	A_TAILING	C_TAILING	G_TAILING	T_TAILING	SEQUENCE_TRIMMING_ONLY	SEQUENCE_TRIMMING	SEQUENCE_TAILING_ONLY	SEQUENCE_TAILING	SEQUENCE_TRIMMING_AND_TAILING	TOTAL_READS_IN_SAMPLE
 sample1.fastq	mir-9-5p	GGTTATCTAG	TCTTTGGTTATCTAGCTGTATGA	16401	502	1.8017	8.7	5.28	59.6	26.42	8.13	18.05	57.75	67.67	9.92	744379
