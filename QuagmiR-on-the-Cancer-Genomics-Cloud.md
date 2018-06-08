@@ -23,7 +23,7 @@
 ### Prepare a QuagmiR task on the Cancer Genomics Cloud
 6. Select fastq file/s and Motif Reference File from within your project
 ![Select data and reference file](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/select-data-2.png)
-7. Edit the [configuration](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-configuration) of the run if necessary
+7. Edit the [configuration](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-configuration) of the run if necessary under `Define App Settings`
  
 ### Run QuagmiR task on the Cancer Genomics Cloud
 8. Click on `Run` 
