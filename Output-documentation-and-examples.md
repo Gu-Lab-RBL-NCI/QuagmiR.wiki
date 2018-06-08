@@ -23,7 +23,7 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
 * [Group results](Output-documentation-and-examples#group-results)
 
 
-### Intermediate data
+## Intermediate data
 `file.collapsed` are generated on the first step of analysis and stored under the `collapsed` folder. They contain the list of all sequences reported on the fastq file and the number of counts for each of them.
 ```
 7608 TCTTTGGTTATCTAGCTGTATG
@@ -40,7 +40,7 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
  ```
 In this example we can see some of the reads pulled with a motif against `miR-9`.
 
-### Isomir summary 
+## Isomir summary 
 The report `file.isomir.tsv` provides the user with a comprehensive list of the isomiRs detected for each reference miRNA. The descriptor provided are the following:
 * `MIRNA` name of the miRNA
 * `MOTIF` nucleotide sequence used as motif to pull reads
@@ -66,7 +66,7 @@ mir-9-3p	GCTAGATAAC	ATAAAGCTAGATAACCGAAAGT	1321	85	0.1234	16.26	28.53	35.58	19.6
  ```
 
 
-### Isomir descriptors 
+## Isomir descriptors 
 The report `file.isomir.sequence_info.tsv`provides the user a tabulated description of all the isomiRs detected in a sample and their isomiR features.
  * `MIRNA ` name of the sequence motif that pulled that read
  *  `SEQUENCE ` sequence of that pulled read
@@ -100,7 +100,7 @@ mir-9-5p	TTTGGTTATCTAGCTGTA	18	148	0.90%	3	0	-	2		8351.201896	11045.74716	5
 mir-9-5p	TCTTTGGTTATCTAGCTGTATG	22	146	0.89%	1	0	-	0		8238.347816	8915.302066	1		
  ```
 
-### Nucleotide composition at base-pair level 
+## Nucleotide composition at base-pair level 
 The report `file.isomir.nucleotide_dist.tsv` provides for each position on the mature miRNA sequence the number of reads covering it and the composition in nucleotides. This allows the user to easily spot any particular position where and editing event takes place or preferred nucleotide tailings by position.
  ```
 MIRNA	NT_POSITION	A	C	G	T	N	READS
@@ -142,7 +142,7 @@ mir-9-5p	29	0.1667	0.0	0.1667	0.6667	0.0	12
 _Example on how the nucleotide composition at base-pair level can be represented._
 ![Example miR-9-5p nucleotides](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/miR-9-5p.png)
 
-### Group results 
+## Group results 
 The `group_results` allows the user to aggregate results from multiple samples into a single report file. By default the name of this aggregated file is set to `cohort1`.
 
 An example of this aggregate format looks as follows:
