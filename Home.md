@@ -21,3 +21,4 @@
 * miRTop: Small RNA standard annotations [project](http://mirtop.github.io/) and [code](https://github.com/miRTop)
 * [miR Tools Gallery](http://mirtoolsgallery.org/miRToolsGallery/)
 * [OMICtools](https://omictools.com/)
+* [Tools4miRs](https://www.tools4mirs.org/)
