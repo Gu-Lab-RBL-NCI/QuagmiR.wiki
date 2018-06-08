@@ -16,7 +16,7 @@
 ### Get Motif Reference file
 5. Add Motif Reference file to your project
 * [Upload your own motif reference file (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
-[Uploader Cancer Genomics Cloud](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/uploader-cgc.png)
+![Uploader Cancer Genomics Cloud](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/uploader-cgc.png)
 * Browse for `motif_list_hsa.fa` under `Public Reference Files` on the tab `Files`
 
 ### Prepare a QuagmiR task on the Cancer Genomics Cloud
