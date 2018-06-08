@@ -18,8 +18,8 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
 
 # Description of QuagmiR Outputs
 * [Intermediate data](Output-documentation-and-examples#intermediate-data)
-* [Isomir summary](Output-documentation-and-examples#Isomir-summary)
-* [Nucleotide composition at base-pair level](Output-documentation-and-examples#Nucleotide-composition-at-base-pair-level)
+* [Isomir summary](Output-documentation-and-examples#isomir-summary)
+* [Nucleotide composition at base-pair level](Output-documentation-and-examples#nucleotide-composition-at-base-pair-level)
 * [Group results](Output-documentation-and-examples#group-results)
 
 
