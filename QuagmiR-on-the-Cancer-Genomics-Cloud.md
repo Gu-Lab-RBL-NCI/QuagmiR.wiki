@@ -10,6 +10,7 @@
 * Click on Tab Apps in your Project
 * Click on `+ Add app`
 * Browse for `QuagmiR` and copy to your project
+[Select QuagmiR from Public Apps](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/public-app.png)
 
 ### Get Motif Reference file
 5. Add Motif Reference file to your project
