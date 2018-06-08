@@ -18,4 +18,4 @@
 ![QuagmiR steps](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/steps.png)
 
 ### Links of interest
-* Small RNA standard annotations [project](http://mirtop.github.io/) and [code](https://github.com/miRTop)
+* miRTop: Small RNA standard annotations [project](http://mirtop.github.io/) and [code](https://github.com/miRTop)
