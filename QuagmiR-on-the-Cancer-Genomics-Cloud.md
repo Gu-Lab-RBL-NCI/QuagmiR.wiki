@@ -4,7 +4,7 @@
 3. Import the data to your project
 * [Upload your own data (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
 ![Uploader Cancer Genomics Cloud](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/uploader-cgc.png)
-* [Browse and select data from TCGA repository](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
+* [Browse and select data from TCGA and TARGET repositories](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
 
 ### Get QuagmiR from the Public Apps Repository
 4. Add QuagmiR app to your project
@@ -21,7 +21,8 @@
 ![Public Reference File](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/public-ref.png)
 
 ### Prepare a QuagmiR task on the Cancer Genomics Cloud
-6. Select fastq file/s from your project
+6. Select fastq file/s and Motif Reference File from within your project
+![Select data and reference file](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/select-data.png)
 7. Edit the [configuration](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-configuration) of the run if necessary
  
 ### Run QuagmiR task on the Cancer Genomics Cloud
