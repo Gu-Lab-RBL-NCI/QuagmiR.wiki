@@ -33,6 +33,15 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
  ```
 In this example we can see some of the reads pulled with a motif against `miR-9`.
 
+### Isomir summary `file.isomir.tsv`
+
+ ```
+MIRNA	MOTIF	CONSENSUS	TOTAL_READS	TOTAL_ISOMIRS	FIDELITY_5P	A_TAILING	C_TAILING	G_TAILING	T_TAILING	SEQUENCE_TRIMMING_ONLY	SEQUENCE_TRIMMING	SEQUENCE_TAILING_ONLY	SEQUENCE_TAILING	SEQUENCE_TRIMMING_AND_TAILING	TOTAL_READS_IN_SAMPLE
+mir-9-5p	GGTTATCTAG	TCTTTGGTTATCTAGCTGTATGA	16401	502	1.8017	8.7	5.28	59.6	26.42	8.13	18.05	57.75	67.67	9.92	744379
+mir-9-3p	GCTAGATAAC	ATAAAGCTAGATAACCGAAAGT	1321	85	0.1234	16.26	28.53	35.58	19.63	24.21	41.19	1.63	18.61	16.98	744379
+ ```
+
+
 ### Isomir descriptors 
 The report`file.isomir.sequence_info.tsv`provides the user a tabulated description of all the isomiRs detected in a sample and their isomiR features.
  * `MIRNA ` name of the sequence motif that pulled that read
@@ -106,7 +115,5 @@ mir-9-5p	27	0.0577	0.1731	0.1731	0.5962	0.0	52
 mir-9-5p	28	0.16	0.04	0.28	0.52	0.0	25
 mir-9-5p	29	0.1667	0.0	0.1667	0.6667	0.0	12
  ```
-
-### Isomir summary `file.isomir.tsv`
 
 ### Group results `group_results`
