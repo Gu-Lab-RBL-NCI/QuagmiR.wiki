@@ -34,7 +34,7 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
 In this example we can see some of the reads pulled with a motif against `miR-9`.
 
 ### Nucleotide composition at base-pair level 
-The report `file.isomir.nucleotide_dist.tsv` provides for each position on the mature miRNA sequence the number of reads covering it and the composition in nucleotides. This allows the user to easily spot any particular position where and editing event takes place or preferred nucleotide tailings by position. 
+The report `file.isomir.nucleotide_dist.tsv` provides for each position on the mature miRNA sequence the number of reads covering it and the composition in nucleotides. This allows the user to easily spot any particular position where and editing event takes place or preferred nucleotide tailings by position.
  ```
 MIRNA	NT_POSITION	A	C	G	T	N	READS
 mir-9-5p	-4	0.0	0.0	0.0	1.0	0.0	1
@@ -75,6 +75,19 @@ mir-9-5p	29	0.1667	0.0	0.1667	0.6667	0.0	12
 
 ### Isomir descriptors 
 The report`file.isomir.sequence_info.tsv`provides the user a tabulated description of all the isomiRs detected in a sample and their isomiR features.
+ `MIRNA ` name of the sequence motif that pulled that read
+ `SEQUENCE ` sequence of that pulled read
+ `LEN_READ ` length (nucleotides) of that pulled read
+ `READS ` number of counts of that pulled read in the sample
+ `RATIO ` percentage of counts of that particular isomiR sequence relative to the total number of counts considered for that miRNA in the sample
+`LEN_TRIM` length (nucleotides) trimmed of that pulled read compared to the reference miRNA 
+`LEN_TAIL` length (nucleotides) tailed of that pulled read compared to the reference miRNA
+`SEQ_TAIL` Nucleotide sequence of that pulled read that have been tailed compared to the reference miRNA
+`VAR_5P` length (nucleotides) miscleaved by Drosha or Dicer of that pulled read compared to the reference miRNA
+`MATCH` Any other motif where the pulled read is also a match
+`CPM` or Counts per Million of that isomiR relative to the total number of reads in the sample
+`RPKM` of that isomiR relative to the total number of reads in the sample
+`DISTANCE` [Levenshtein distances](https://en.wikipedia.org/wiki/Levenshtein_distance) of that particular sequence to the reference miRNA for which it has been selected.
 
  ```
 MIRNA	SEQUENCE	LEN_READ	READS	RATIO	LEN_TRIM	LEN_TAIL	SEQ_TAIL	VAR_5P	MATCH	CPM	RPKM	DISTANCE		16401
