@@ -33,6 +33,40 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
  ```
 In this example we can see some of the reads pulled with a motif against `miR-9`.
 
+### Isomir descriptors 
+The report`file.isomir.sequence_info.tsv`provides the user a tabulated description of all the isomiRs detected in a sample and their isomiR features.
+ * `MIRNA ` name of the sequence motif that pulled that read
+ *  `SEQUENCE ` sequence of that pulled read
+ * `LEN_READ ` length (nucleotides) of that pulled read
+ *  `READS ` number of counts of that pulled read in the sample
+ *  `RATIO ` percentage of counts of that particular isomiR sequence relative to the total number of counts considered for that miRNA in the sample
+ * `LEN_TRIM` length (nucleotides) trimmed of that pulled read compared to the reference miRNA 
+ * `LEN_TAIL` length (nucleotides) tailed of that pulled read compared to the reference miRNA
+ * `SEQ_TAIL` Nucleotide sequence of that pulled read that have been tailed compared to the reference miRNA
+ * `VAR_5P` length (nucleotides) miscleaved by Drosha or Dicer of that pulled read compared to the reference miRNA
+ * `MATCH` Any other motif where the pulled read is also a match
+ * `CPM` or Counts per Million of that isomiR relative to the total number of reads in the sample
+ * `RPKM` of that isomiR relative to the total number of reads in the sample
+ * `DISTANCE` [Levenshtein distances](https://en.wikipedia.org/wiki/Levenshtein_distance) of that particular sequence to the reference miRNA for which it has been selected.
+
+ ```
+MIRNA	SEQUENCE	LEN_READ	READS	RATIO	LEN_TRIM	LEN_TAIL	SEQ_TAIL	VAR_5P	MATCH	CPM	RPKM	DISTANCE		16401
+mir-9-5p	TTTGGTTATCTAGCTGTATGAG	22	4774	29.11%	0	1	G	2		269382.6882	291518.1648	3	0	2.664471679
+mir-9-5p	TTTGGTTATCTAGCTGTATGAGT	23	2063	12.58%	0	2	GT	2		116408.9832	120497.2899	4	1	17.34650326
+mir-9-5p	TTTGGTTATCTAGCTGTATGA	21	2052	12.51%	0	0	-	2		115788.2857	131269.5357	2	2	78.06841046
+mir-9-5p	CTTTGGTTATCTAGCTGTATGA	22	1881	11.47%	0	0	-	1		106139.2619	114860.8437	1	3	1.335284434
+mir-9-5p	TTTGGTTATCTAGCTGTATG	20	594	3.62%	1	0	-	2		33517.66166	39899.02993	3	4	0.268276325
+mir-9-5p	TTTGGTTATCTAGCTGTATGAA	22	484	2.95%	0	1	A	2		27310.68728	29554.83698	3	5	0.310956649
+mir-9-5p	TTTGGTTATCTAGCTGTATGAGC	23	282	1.72%	0	2	GC	2		15912.42523	16471.27279	4		
+mir-9-5p	TTTGGTTATCTAGCTGTATGAGA	23	282	1.72%	0	2	GA	2		15912.42523	16471.27279	4		
+mir-9-5p	TTTGGTTATCTAGCTGTATGG	21	231	1.41%	1	1	G	2		13034.6462	14777.41849	3		
+mir-9-5p	TTTGGTTATCTAGCTGTATGAGG	23	217	1.32%	0	2	GG	2		12244.66764	12674.70282	4		
+mir-9-5p	CTTTGGTTATCTAGCTGTATG	21	217	1.32%	1	0	-	1		12244.66764	13881.81737	2		
+mir-9-5p	CTTTGGTTATCTAGCTGTATGG	22	176	1.07%	1	1	G	1		9931.159011	10747.21345	2		
+mir-9-5p	TTTGGTTATCTAGCTGTA	18	148	0.90%	3	0	-	2		8351.201896	11045.74716	5		
+mir-9-5p	TCTTTGGTTATCTAGCTGTATG	22	146	0.89%	1	0	-	0		8238.347816	8915.302066	1		
+ ```
+
 ### Nucleotide composition at base-pair level 
 The report `file.isomir.nucleotide_dist.tsv` provides for each position on the mature miRNA sequence the number of reads covering it and the composition in nucleotides. This allows the user to easily spot any particular position where and editing event takes place or preferred nucleotide tailings by position.
  ```
@@ -71,40 +105,6 @@ mir-9-5p	26	0.1684	0.1158	0.1368	0.5789	0.0	190
 mir-9-5p	27	0.0577	0.1731	0.1731	0.5962	0.0	52
 mir-9-5p	28	0.16	0.04	0.28	0.52	0.0	25
 mir-9-5p	29	0.1667	0.0	0.1667	0.6667	0.0	12
- ```
-
-### Isomir descriptors 
-The report`file.isomir.sequence_info.tsv`provides the user a tabulated description of all the isomiRs detected in a sample and their isomiR features.
- `MIRNA ` name of the sequence motif that pulled that read
- `SEQUENCE ` sequence of that pulled read
- `LEN_READ ` length (nucleotides) of that pulled read
- `READS ` number of counts of that pulled read in the sample
- `RATIO ` percentage of counts of that particular isomiR sequence relative to the total number of counts considered for that miRNA in the sample
-`LEN_TRIM` length (nucleotides) trimmed of that pulled read compared to the reference miRNA 
-`LEN_TAIL` length (nucleotides) tailed of that pulled read compared to the reference miRNA
-`SEQ_TAIL` Nucleotide sequence of that pulled read that have been tailed compared to the reference miRNA
-`VAR_5P` length (nucleotides) miscleaved by Drosha or Dicer of that pulled read compared to the reference miRNA
-`MATCH` Any other motif where the pulled read is also a match
-`CPM` or Counts per Million of that isomiR relative to the total number of reads in the sample
-`RPKM` of that isomiR relative to the total number of reads in the sample
-`DISTANCE` [Levenshtein distances](https://en.wikipedia.org/wiki/Levenshtein_distance) of that particular sequence to the reference miRNA for which it has been selected.
-
- ```
-MIRNA	SEQUENCE	LEN_READ	READS	RATIO	LEN_TRIM	LEN_TAIL	SEQ_TAIL	VAR_5P	MATCH	CPM	RPKM	DISTANCE		16401
-mir-9-5p	TTTGGTTATCTAGCTGTATGAG	22	4774	29.11%	0	1	G	2		269382.6882	291518.1648	3	0	2.664471679
-mir-9-5p	TTTGGTTATCTAGCTGTATGAGT	23	2063	12.58%	0	2	GT	2		116408.9832	120497.2899	4	1	17.34650326
-mir-9-5p	TTTGGTTATCTAGCTGTATGA	21	2052	12.51%	0	0	-	2		115788.2857	131269.5357	2	2	78.06841046
-mir-9-5p	CTTTGGTTATCTAGCTGTATGA	22	1881	11.47%	0	0	-	1		106139.2619	114860.8437	1	3	1.335284434
-mir-9-5p	TTTGGTTATCTAGCTGTATG	20	594	3.62%	1	0	-	2		33517.66166	39899.02993	3	4	0.268276325
-mir-9-5p	TTTGGTTATCTAGCTGTATGAA	22	484	2.95%	0	1	A	2		27310.68728	29554.83698	3	5	0.310956649
-mir-9-5p	TTTGGTTATCTAGCTGTATGAGC	23	282	1.72%	0	2	GC	2		15912.42523	16471.27279	4		
-mir-9-5p	TTTGGTTATCTAGCTGTATGAGA	23	282	1.72%	0	2	GA	2		15912.42523	16471.27279	4		
-mir-9-5p	TTTGGTTATCTAGCTGTATGG	21	231	1.41%	1	1	G	2		13034.6462	14777.41849	3		
-mir-9-5p	TTTGGTTATCTAGCTGTATGAGG	23	217	1.32%	0	2	GG	2		12244.66764	12674.70282	4		
-mir-9-5p	CTTTGGTTATCTAGCTGTATG	21	217	1.32%	1	0	-	1		12244.66764	13881.81737	2		
-mir-9-5p	CTTTGGTTATCTAGCTGTATGG	22	176	1.07%	1	1	G	1		9931.159011	10747.21345	2		
-mir-9-5p	TTTGGTTATCTAGCTGTA	18	148	0.90%	3	0	-	2		8351.201896	11045.74716	5		
-mir-9-5p	TCTTTGGTTATCTAGCTGTATG	22	146	0.89%	1	0	-	0		8238.347816	8915.302066	1		
  ```
 
 ### Isomir summary `file.isomir.tsv`
