@@ -33,7 +33,46 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
  ```
 In this example we can see some of the reads pulled with a motif against `miR-9`.
 
-### Nucleotide composition at base-pair level `file.isomir.nucleotide_dist.tsv`
+### Nucleotide composition at base-pair level 
+The report `file.isomir.nucleotide_dist.tsv` provides for each position on the mature miRNA sequence the number of reads covering it and the composition in nucleotides. This allows the user to easily spot any particular position where and editing event takes place or preferred nucleotide tailings by position. 
+ ```
+MIRNA	NT_POSITION	A	C	G	T	N	READS
+mir-9-5p	-4	0.0	0.0	0.0	1.0	0.0	1
+mir-9-5p	-3	0.0	0.0	1.0	0.0	0.0	1
+mir-9-5p	-2	0.0	0.0	1.0	0.0	0.0	2
+mir-9-5p	-1	0.75	0.0	0.0	0.25	0.0	4
+mir-9-5p	0	0.0022	0.0022	0.0	0.9955	0.0	445
+mir-9-5p	1	0.0003	0.9976	0.0006	0.0015	0.0	3323
+mir-9-5p	2	0.0006	0.0036	0.0004	0.9954	0.0	16242
+mir-9-5p	3	0.0002	0.0021	0.0003	0.9974	0.0	16390
+mir-9-5p	4	0.0004	0.0021	0.0002	0.9973	0.0	16395
+mir-9-5p	5	0.0	0.0	1.0	0.0	0.0	16401
+mir-9-5p	6	0.0	0.0	1.0	0.0	0.0	16401
+mir-9-5p	7	0.0	0.0	0.0	1.0	0.0	16401
+mir-9-5p	8	0.0	0.0	0.0	1.0	0.0	16401
+mir-9-5p	9	1.0	0.0	0.0	0.0	0.0	16401
+mir-9-5p	10	0.0	0.0	0.0	1.0	0.0	16401
+mir-9-5p	11	0.0	1.0	0.0	0.0	0.0	16401
+mir-9-5p	12	0.0	0.0	0.0	1.0	0.0	16401
+mir-9-5p	13	1.0	0.0	0.0	0.0	0.0	16401
+mir-9-5p	14	0.0	0.0	1.0	0.0	0.0	16401
+mir-9-5p	15	0.0002	0.9988	0.0	0.0009	0.0	16401
+mir-9-5p	16	0.0005	0.0017	0.0002	0.9975	0.0	16393
+mir-9-5p	17	0.0004	0.0002	0.9988	0.0006	0.0	16390
+mir-9-5p	18	0.0006	0.003	0.0007	0.9957	0.0	16389
+mir-9-5p	19	0.9935	0.0008	0.0043	0.0015	0.0	16342
+mir-9-5p	20	0.0004	0.0055	0.0063	0.9878	0.0	16040
+mir-9-5p	21	0.0079	0.0008	0.9878	0.0036	0.0	15975
+mir-9-5p	22	0.9316	0.0064	0.0407	0.0212	0.0	14790
+mir-9-5p	23	0.0585	0.0097	0.8991	0.0327	0.0	9834
+mir-9-5p	24	0.0848	0.1026	0.0735	0.7392	0.0	3880
+mir-9-5p	25	0.0519	0.1398	0.0652	0.743	0.0	751
+mir-9-5p	26	0.1684	0.1158	0.1368	0.5789	0.0	190
+mir-9-5p	27	0.0577	0.1731	0.1731	0.5962	0.0	52
+mir-9-5p	28	0.16	0.04	0.28	0.52	0.0	25
+mir-9-5p	29	0.1667	0.0	0.1667	0.6667	0.0	12
+ ```
+
 ### Isomir descriptors `file.isomir.sequence_info.tsv`
 ### Isomir summary `file.isomir.tsv`
 
