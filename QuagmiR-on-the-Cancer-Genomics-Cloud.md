@@ -32,4 +32,4 @@
 Cancer Genomics Cloud allow the creation of workflows combining different bioinformatic tools ([see more](https://docs.cancergenomicscloud.org/docs/create-a-workflow)).
 
 _Example of a workflow on the Cancer Genomics Cloud combining `Picard SamToFastq` to convert `*.bam` files into `*.fastq`. Followed by a `FastQC Analysis` report and `QuagmiR`_
-[QuagmiR workflow on CGC](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/cgc_quagmir_workflow.png)
+![QuagmiR workflow on CGC](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/cgc_quagmir_workflow.png)
