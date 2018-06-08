@@ -16,6 +16,13 @@ Seq.5  AGC dist=1
 
 The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#customized-distance-metrics), although the default value is 1. The filtering parameters for the 5' and 3' regions may be set independently to capture the asymmetrical distribution of the sequence heterogeneity. By this approach, users can customize the mapping process to focus on particular types of isomiRs. For example, 3’ isomiRs can be specifically targeted by setting the 5’ distance to 0 and leaving the 3’ distance open to any value (set to -1).
 
+# Description of QuagmiR Outputs
+* [Intermediate data](Output-documentation-and-examples#intermediate-data)
+* [Isomir summary](Output-documentation-and-examples#Isomir-summary)
+* [Nucleotide composition at base-pair level](Output-documentation-and-examples#Nucleotide-composition-at-base-pair-level)
+* [Group results](Output-documentation-and-examples#group-results)
+
+
 ### Intermediate data
 `file.collapsed` are generated on the first step of analysis and stored under the `collapsed` folder. They contain the list of all sequences reported on the fastq file and the number of counts for each of them.
 ```
