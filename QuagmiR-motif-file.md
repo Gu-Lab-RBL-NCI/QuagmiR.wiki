@@ -8,6 +8,8 @@ The `motif-consensus.fa` file will have the following structure:
   ```
 where `miRNA_motif` will be the unique n-mer sequence that characterizes the uniquely the miRNA, and `miRNA_consensus_sequence` the canonical sequence of the miRNA we are comparing all isomiR to.
 
+![miRBase coverage](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/coverage.png)
+
 In order to increase sensitivity to RNA editing events that may impact the miRNA sequence, the `miRNA_motif` takes into account the inclusion of [ambiguous nucleotides](https://genomevolution.org/wiki/index.php/Ambiguous_nucleotide).
 
 |Code|Bases|
