@@ -3,6 +3,7 @@
 2. [Create a Project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
 3. Import the data to your project
 * [Upload your own data (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
+![Uploader Cancer Genomics Cloud](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/uploader-cgc.png)
 * [Browse and select data from TCGA repository](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
 
 ### Get QuagmiR from the Public Apps Repository
@@ -16,7 +17,6 @@
 ### Get Motif Reference file
 5. Add Motif Reference file to your project
 * [Upload your own motif reference file (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
-![Uploader Cancer Genomics Cloud](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/uploader-cgc.png)
 * Browse for `motif_list_hsa.fa` under `Public Reference Files` on the tab `Files`
 
 ### Prepare a QuagmiR task on the Cancer Genomics Cloud
