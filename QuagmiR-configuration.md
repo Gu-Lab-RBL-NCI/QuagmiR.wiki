@@ -58,15 +58,16 @@ display_distance_metric: True
 In order to increase the sensitivity to RNA editing events that may happen in the miRNA, the miRNA_motif allow the usage of ambiguous nucleotides by `ambiguous_letters: True`. Further details of this feature can be found under [[the motif section|QuagmiR-motif-file]]. _Note that running QuagmiR on this mode increases its runtime. The activation of this mode also allows the matching of eventual sequence with ambiguous nucleotides from the `fastq` file._
 
 ## DESTRUCTIVE MOTIF PULL
-destructive_motif_pull: False
+The function `destructive_motif_pull` when `True` allows to assign reads that match for more than one motif to the one that presents the least distance to the full miRNA sequence.
 
 ## INPUT
-motif_consensus_file: 'motif-consensus.fa'
+The `motif_consensus_file:'motif-consensus.fa'` established the input references that will be taken by QuagmiR to perform the sequence motif pull and posterior isomiR analysis. 
 
 ## OUTPUT
-group_output_name: 'cohort1'
+The `group_output_name:` allows the user to aggregate results from multiple samples into a single report file. By default the name of this aggregated file is set to `cohort1`.
 
 ## CUSTOMIZED DISTANCE METRICS
+The distance matrix allow the user to change the penalty or distance score assigned to each possible variant on a read compared to the reference sequence.
  ```
 deletion_score: 1
 insertion_score: 1
