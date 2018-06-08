@@ -31,6 +31,7 @@ The penalty or distance of any change may be [fine-tuned](QuagmiR-configuration#
    1 TCTTTGGTTATCTAGCTGTATGAAATA
    1 TCTTTGGTTATCTAGCTGTATGAAATCTTGATTTTT
  ```
+In this example we can see some of the reads pulled with a motif against `miR-9`.
 
 ### Nucleotide composition at base-pair level `file.isomir.nucleotide_dist.tsv`
 ### Isomir descriptors `file.isomir.sequence_info.tsv`
