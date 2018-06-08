@@ -1,13 +1,18 @@
 # Welcome to the QuagmiR wiki!
 
-## Index
+### QuagmiR basics
 
-### [[How to use QuagmiR on your own computer|How-to-use-QuagmiR-on-your-own-computer]]
-### [[Manual|Manual]]
-### [[Output documentation and examples|Output-documentation-and-examples]]
-### [[QuagmiR on the Cancer Genomics Cloud|QuagmiR-on-the-Cancer-Genomics-Cloud]]  
-### [[QuagmiR on Biowulf|QuagmiR-on-Biowulf]]  
+1. [[QuagmiR motif file|QuagmiR-motif-file]]
+2. [[QuagmiR configuration|QuagmiR-configuration]]
+3. [[QuagmiR Output and Examples|Output-documentation-and-examples]]
+4. [[QuagmiR on Cancer Genome Cloud|QuagmiR-on-the-Cancer-Genomics-Cloud]]
 
 
-## QuagmiR steps
+### QuagmiR Advanced
+* [[Scripts to generate motif files|Running-script-to-generate-unique-motifs-from-miRBase]]
+* [[QuagmiR on local machines|How-to-use-QuagmiR-on-your-own-computer]]
+* [[QuagmiR on Biowulf|QuagmiR-on-Biowulf]]
+
+
+### QuagmiR steps
 ![QuagmiR steps](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/steps.png)
