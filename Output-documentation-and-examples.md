@@ -35,22 +35,22 @@ In this example we can see some of the reads pulled with a motif against `miR-9`
 
 ### Isomir summary 
 The report `file.isomir.tsv` provides the user with a comprehensive list of the isomiRs detected for each reference miRNA. The descriptor provided are the following:
-* `MIRNA`
-* `MOTIF`
-* `CONSENSUS`
-* `TOTAL_READS`
-* `TOTAL_ISOMIRS`
-* `FIDELITY_5P`
-* `A_TAILING`
-* `C_TAILING`
-* `G_TAILING`
-* `T_TAILING`
-* `SEQUENCE_TRIMMING_ONLY`
-* `SEQUENCE_TRIMMING`
-* `SEQUENCE_TAILING_ONLY`
-* `SEQUENCE_TAILING`
-* `SEQUENCE_TRIMMING_AND_TAILING`
-* `TOTAL_READS_IN_SAMPLE`
+* `MIRNA` name of the miRNA
+* `MOTIF` nucleotide sequence used as motif to pull reads
+* `CONSENSUS` miRNA nucleotide reference sequence (based on miRBase) 
+* `TOTAL_READS` total number of reads for that miRNA after the filtering step
+* `TOTAL_ISOMIRS` total number of isomiRs detected for that miRNA after the filtering step
+* `FIDELITY_5P` 5' isomiRs cleavage fidelity as defined in [Gu et al. Cell (2012)](https://www.ncbi.nlm.nih.gov/pubmed/23141545)
+* `A_TAILING` percentage of reads with A in the tail sequence
+* `C_TAILING` percentage of reads with C in the tail sequence
+* `G_TAILING` percentage of reads with G in the tail sequence
+* `T_TAILING` percentage of reads with T in the tail sequence
+* `SEQUENCE_TRIMMING_ONLY` percentage of reads with trimming, no tail added
+* `SEQUENCE_TRIMMING`  percentage of reads with trimming
+* `SEQUENCE_TAILING_ONLY` percentage of reads with tail added on the top of reference sequence
+* `SEQUENCE_TAILING` percentage of reads with added tail
+* `SEQUENCE_TRIMMING_AND_TAILING`  percentage of reads with both trim and tail
+* `TOTAL_READS_IN_SAMPLE`  total number of reads in the sample (fastq file)
 
  ```
 MIRNA	MOTIF	CONSENSUS	TOTAL_READS	TOTAL_ISOMIRS	FIDELITY_5P	A_TAILING	C_TAILING	G_TAILING	T_TAILING	SEQUENCE_TRIMMING_ONLY	SEQUENCE_TRIMMING	SEQUENCE_TAILING_ONLY	SEQUENCE_TAILING	SEQUENCE_TRIMMING_AND_TAILING	TOTAL_READS_IN_SAMPLE
