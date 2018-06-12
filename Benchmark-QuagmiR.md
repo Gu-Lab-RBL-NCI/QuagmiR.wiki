@@ -9,7 +9,8 @@ We simulated all biological scenarios described in the literature:
 ![Example modifications bechmarked](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/bench.png)
 
 ### Code:
-[QuagmiR simulated reads and benchmark](https://github.com/Gu-Lab-RBL-NCI/simulate-miRNA-reads)
+[QuagmiR benchmark scripts](https://github.com/Gu-Lab-RBL-NCI/simulate-miRNA-reads)
+[QuagmiR simulated reads](https://github.com/Gu-Lab-RBL-NCI/simulate-miRNA-reads/tree/master/SimulatedReads)
 
 ### Acknowledgements:
-[S. Nesic](https://github.com/snesic)
+[S. Nesic](https://github.com/snesic) who modified previous scripts from [L. Pantano](https://github.com/lpantano/mypubs/tree/master/mirna/mirannotation) and run the analysis on QuagmiR and other miRNA aligners.
