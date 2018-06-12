@@ -5,11 +5,11 @@ We simulated all biological scenarios described in the literature:
 * Trimming and tailoring events described on the 3' end were simulated with an untemplated gain and loss of nucleotides.
 * Internal editing events such as A-to-I [(Li et al. Genome Res. 2017)](https://genome.cshlp.org/content/28/1/132.full) were simulated by single nucleotide changes in the mature sequence.
 
-Example:
+### Example:
 ![Example modifications bechmarked](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/bench.png)
 
-Code:
-![QuagmiR simulated reads and benchmark](https://github.com/Gu-Lab-RBL-NCI/simulate-miRNA-reads)
+### Code:
+[QuagmiR simulated reads and benchmark](https://github.com/Gu-Lab-RBL-NCI/simulate-miRNA-reads)
 
-Acknowledgements:
+### Acknowledgements:
 [S. Nesic](https://github.com/snesic)
