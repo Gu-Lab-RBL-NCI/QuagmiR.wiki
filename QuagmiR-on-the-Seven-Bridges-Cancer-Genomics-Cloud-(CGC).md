@@ -25,6 +25,7 @@
  >> * Browse for the file in the `Public Reference Files`.
  >> * Check the checkbox next to the file.
  >> * Click `Copy to Project`.
+
 ![Public Reference File](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/public-ref.png)
 
 ### Prepare a QuagmiR task on the Cancer Genomics Cloud
