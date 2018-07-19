@@ -20,11 +20,11 @@
 5. Add a motif reference file to your project using one of the following approaches:
 * [Create your own file,](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-motif-file) and upload it to your project (see step 3).
 * Copy the available `motif_list_hsa.fa` reference file into your project.
- >>    * Click on the `Files` tab in your project.
- >>    * Click on `+ Add app`.
- >>    * Browse for the file in the `Public Reference Files`.
- >>    * Check the checkbox next to the file.
- >>    * Click `Copy to Project`.
+    * Click on the `Files` tab in your project.
+    * Click on `+ Add app`.
+    * Browse for the file in the `Public Reference Files`.
+    * Check the checkbox next to the file.
+    * Click `Copy to Project`.
 
 ![Public Reference File](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/public-ref.png)
 
