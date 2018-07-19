@@ -32,12 +32,15 @@
 6. Click on the `Apps` tab in your project.
 7. Next to the QuagmiR app, click `Run`.
 8. In the `Set Input Data` tab, select the desired fastq file(s) and motif reference file from within your project.
+
 ![Select data and reference file](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/select-data-2.png)
+
 9. Edit the [configuration](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-configuration) of the run as needed in the `Define App Settings` tab.
 10. Click on `Run`.
 
-# QuagmiR workflows on the Cancer Genomics Cloud
-Cancer Genomics Cloud allow the creation of workflows combining different bioinformatic tools ([see more](https://docs.cancergenomicscloud.org/docs/create-a-workflow)).
+# Create a custom QuagmiR workflow
+11. If desired, use the CGC Workflow Editor to [create a custom workflow](https://docs.cancergenomicscloud.org/docs/create-a-workflow) that combines `QuagmiR` with other available bioinformatics tools.
 
-_Example of a workflow on the Cancer Genomics Cloud combining `Picard SamToFastq` to convert `*.bam` files into `*.fastq`. Followed by a `FastQC Analysis` report and `QuagmiR`_
+_Example workflow on the CGC that uses `Picard SamToFastq` to convert `*.bam` files into `*.fastq`followed by analysis of those files using `FastQC Analysis` and `QuagmiR`_
+
 ![QuagmiR workflow on CGC](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/cgc_quagmir_workflow.png)
