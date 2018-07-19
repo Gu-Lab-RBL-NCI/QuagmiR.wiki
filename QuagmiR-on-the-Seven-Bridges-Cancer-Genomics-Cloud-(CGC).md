@@ -3,9 +3,9 @@
 2. [Create a project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
 ### Import data into your project
 3. Import data into your project using one of the following approaches:
-* [Upload your own data (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
+* Upload your own data using the [CGC Uploader](https://docs.cancergenomicscloud.org/docs/upload-via-the-cgc-uploader) (recommended) or other available tools 
 ![Uploader Cancer Genomics Cloud](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/uploader-cgc.png)
-* [Browse and select data from TCGA and TARGET repositories](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
+* Browse and select data from one of the publicly available datasets on the CGC using the [Data Browsers](https://docs.cancergenomicscloud.org/docs/data-browser-query-start-from-scratch)
 
 ### Get QuagmiR from the Public Apps Repository
 4. Add QuagmiR app to your project
