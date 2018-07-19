@@ -1,24 +1,30 @@
 ### Create a [CGC](https://cgc.sbgenomics.com/) account and project
-1. [Create an account on the CGC](https://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc)
-2. [Create a project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
-### Import data into your project
+1. [Create an account on the CGC](https://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc).
+2. [Create a project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-).
+### Import data into your project.
 3. Import data into your project using one of the following approaches:
 * Upload your own data using the [CGC Uploader](https://docs.cancergenomicscloud.org/docs/upload-via-the-cgc-uploader) (recommended) or other available tools 
 ![Uploader Cancer Genomics Cloud](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/uploader-cgc.png)
 * Browse and select data from one of the publicly available datasets on the CGC using the [Data Browsers](https://docs.cancergenomicscloud.org/docs/data-browser-query-start-from-scratch)
 
-### Get QuagmiR from the Public Apps Repository
-4. Add QuagmiR app to your project
-* Click on Tab Apps in your Project
-* Click on `+ Add app`
-* Browse for `QuagmiR` and copy to your project
+### Copy QuagmiR to your project
+4. Add the `QuagmiR` app to your project.
+* Click on the `Apps` tab in your project.
+* Click on `+ Add app`.
+* Browse for `QuagmiR` in the CGC Public Apps gallery.
+* Click `Copy` to copy `QuagmiR` to your project.
 
 ![Select QuagmiR from Public Apps](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/public-app.png)
 
-### Get Motif Reference file
-5. Add Motif Reference file to your project
-* [Upload your own motif reference file](QuagmiR-motif-file)
-* Browse for `motif_list_hsa.fa` under `Public Reference Files` on the tab `Files`
+### Add a motif reference file to your project
+5. Add a motif reference file to your project using one of the following approaches:
+* [Create your own file,](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-motif-file) and upload it to your project (see step 3).
+* Copy the available `motif_list_hsa.fa` reference file into your project.
+** Click on the `Files` tab in your project.
+** Click on `+ Add app`.
+** Browse for the file in the `Public Reference Files`.
+** Check the checkbox next to the file.
+** Click `Copy to Project`.
 ![Public Reference File](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/public-ref.png)
 
 ### Prepare a QuagmiR task on the Cancer Genomics Cloud
