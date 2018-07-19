@@ -1,7 +1,8 @@
-### Get an account on [Cancer Genomics Cloud](https://cgc.sbgenomics.com/) and data selection
-1. [Create a CGC user](https://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc)
-2. [Create a Project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
-3. Import the data to your project
+### Create a [CGC](https://cgc.sbgenomics.com/) account and project
+1. [Create an account on the CGC](https://docs.cancergenomicscloud.org/docs/sign-up-for-the-cgc)
+2. [Create a project](https://docs.cancergenomicscloud.org/docs/quickstart#section--create-a-project-)
+### Import data into your project
+3. Import data into your project using one of the following approaches:
 * [Upload your own data (Cancer Genomics Cloud Uploader - recommended)](https://docs.cancergenomicscloud.org/docs/upload-to-the-cgc)
 ![Uploader Cancer Genomics Cloud](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/uploader-cgc.png)
 * [Browse and select data from TCGA and TARGET repositories](https://docs.cancergenomicscloud.org/docs/quickstart#section-add-analysis-data)
