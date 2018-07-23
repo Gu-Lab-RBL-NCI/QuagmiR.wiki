@@ -4,10 +4,10 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 
 * Column 1: seqID: precursor name
 * Column 2: source: databases used (miRBase21, miRBase22)
-* Column 3: type: `ref_miRNA, isomiR`(SO:0002166 ref_miRNA and SO:0002167 isomiR)
+* Column 3: type: Based on [sequence ontology](http://sequenceontology.org/browser/current_svn/term/SO:0002166) guidelines `ref_miRNA, isomiR`(SO:0002166 for ref_miRNA and SO:0002167 for isomiR)
 * Column 4: start genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38) 
 * Column 5: end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38) 
-* Column 6: Distance score calculated by QuagmiR based on Levenshtein edit distance.
-* Column 7: strand: In the case of mapping against precursor should be always `+`.
+* Column 6: Distance score calculated by QuagmiR based on [Levenshtein edit distance](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples).
+* Column 7: strand: In this case we are mapping against precursor sequence therefore we leave it always as `+`.
 * Column 8: phase: Currently not relevant. This can be: `.`
 * Column 9: attributes:
