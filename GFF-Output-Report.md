@@ -1,0 +1,1 @@
+_In an effort to integrate QuagmiR outputs with the guidelines provided by the miRTop community, we have incorporated in the reports an output in the GFF3 format._
