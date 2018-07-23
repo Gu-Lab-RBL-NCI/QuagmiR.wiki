@@ -1,1 +1,1 @@
-_In an effort to integrate QuagmiR outputs with the guidelines provided by the miRTop community, we have incorporated in the reports an output in the GFF3 format._
+_In an effort to integrate QuagmiR outputs with the guidelines provided by the [miRTop community](https://github.com/miRTop), we have incorporated in the reports an output in the [mirGFF3](https://github.com/miRTop/mirGFF3/blob/master/definition.md) format._
