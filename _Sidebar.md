@@ -2,7 +2,7 @@
 * [[QuagmiR motif file|QuagmiR-motif-file]]
 * [[QuagmiR configuration|QuagmiR-configuration]]
 * [[QuagmiR Output and Examples|Output-documentation-and-examples]]
-* [[QuagmiR on Cancer Genome Cloud|QuagmiR-on-the-Seven-Bridges-Cancer-Genomics-Cloud-(CGC)]]
+* [[QuagmiR on Cancer Genomics Cloud|QuagmiR-on-the-Seven-Bridges-Cancer-Genomics-Cloud-(CGC)]]
 * [[QuagmiR GFF Output|GFF-Output-Report]]
 
 ## QuagmiR Advanced
