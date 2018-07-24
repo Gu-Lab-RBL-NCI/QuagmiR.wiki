@@ -7,8 +7,25 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 * Column 3: type: Based on [sequence ontology](http://sequenceontology.org/browser/current_svn/term/SO:0002166) guidelines `ref_miRNA, isomiR`(SO:0002166 for ref_miRNA and SO:0002167 for isomiR)
 * Column 4: start position based on the precursor sequence 
 * Column 5: end position based on the precursor sequence 
-* Column 6: Distance score calculated by QuagmiR based on [Levenshtein edit distance](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples).
+* Column 6: Distance score calculated by QuagmiR based on [Levenshtein edit distance](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples)
 * Column 7: strand: In this case we are mapping against precursor sequence therefore we leave it always as `+`.
 * Column 8: phase: Currently not relevant. This can be: `.`
 * Column 9: attributes:
 end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
+
+```
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGGGGGGATTTGTTGCATTAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCAATAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCATCAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCATTGC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCTTTAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
+hsa-mir-19b-2	miRBase21	SO:0002166	61	84	0.0	+	.	Name=hsa-miR-19b-3p-1-2;Parent=hsa-mir-19b-2;sequence=TGTGCAAATCCATGCAAAACTGA;genomic=chrX:134169632-134169655;expression=1;number_of_paralogs=2
+hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;sequence=CAAAGTGCTCATAGTGCAAGTAG;genomic=chrX:134169714-134169737;expression=1;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;sequence=CAAAGTGCTCATAGTGCAGGTGG;genomic=chrX:134169714-134169737;expression=1;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;sequence=CAGAGTGCTCATAGTGCAGGTAG;genomic=chrX:134169714-134169737;expression=1;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;sequence=ACAGTAGTATGGGCACTTCCAG;genomic=chrX:134169752-134169774;expression=1;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;sequence=ACTGTAGTATGGGCACTTCCAA;genomic=chrX:134169752-134169774;expression=1;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;sequence=ATTGTAGTATGGGCACTTCCAG;genomic=chrX:134169752-134169774;expression=1;number_of_paralogs=1
+hsa-mir-18b	miRBase21	SO:0002167	48	70	1.0	+	.	Name=hsa-miR-18b-3p;Parent=hsa-mir-18b;sequence=CGCCCTAAATGCCCCTTCTGGC;genomic=chrX:134169989-134170011;expression=1;number_of_paralogs=1
+hsa-mir-18b	miRBase21	SO:0002167	48	70	1.0	+	.	Name=hsa-miR-18b-3p;Parent=hsa-mir-18b;sequence=TTCCCTAAATGCCCCTTCTGGC;genomic=chrX:134169989-134170011;expression=1;number_of_paralogs=1
+ ```
