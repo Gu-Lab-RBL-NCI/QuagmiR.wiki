@@ -2,15 +2,15 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 
 ## Columns
 
-* _Column 1: seqID:_ precursor name
-* _Column 2: source:_ databases used (miRBase21, miRBase22)
-* _Column 3: type:_ Based on [sequence ontology](http://sequenceontology.org/browser/current_svn/term/SO:0002166) guidelines `ref_miRNA, isomiR`(SO:0002166 for ref_miRNA and SO:0002167 for isomiR)
-*_ Column 4: start_ position based on the precursor sequence 
-* _Column 5: end_ position based on the precursor sequence 
-* _Column 6: Distance score_ calculated by QuagmiR based on [Levenshtein edit distance](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples)
-* _Column 7: strand:_ In this case we are mapping against precursor sequence therefore we leave it always as `+`.
-* _Column 8: phase:_ Currently not relevant. This can be: `.`
-* _Column 9: attributes:_
+* _**Column 1:** seqID:_ precursor name
+* _**Column 2:** source:_ databases used (miRBase21, miRBase22)
+* _**Column 3:** type:_ Based on [sequence ontology](http://sequenceontology.org/browser/current_svn/term/SO:0002166) guidelines `ref_miRNA, isomiR`(SO:0002166 for ref_miRNA and SO:0002167 for isomiR)
+* _**Column 4:** start_ position based on the precursor sequence 
+* _**Column 5:** end_ position based on the precursor sequence 
+* _**Column 6:** Distance score_ calculated by QuagmiR based on [Levenshtein edit distance](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples)
+* _**Column 7**: strand:_ In this case we are mapping against precursor sequence therefore we leave it always as `+`.
+* _**Column 8:** phase:_ Currently not relevant. This can be: `.`
+* _**Column 9:** attributes:_
     * _Name:_ mature miRNA name
     * _Parent:_ primary miRNA name
     * _sequence:_ sequence of the read
