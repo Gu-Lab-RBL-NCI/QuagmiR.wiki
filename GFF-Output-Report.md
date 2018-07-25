@@ -2,21 +2,21 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 
 ## Columns
 
-* Column 1: seqID: precursor name
-* Column 2: source: databases used (miRBase21, miRBase22)
-* Column 3: type: Based on [sequence ontology](http://sequenceontology.org/browser/current_svn/term/SO:0002166) guidelines `ref_miRNA, isomiR`(SO:0002166 for ref_miRNA and SO:0002167 for isomiR)
-* Column 4: start position based on the precursor sequence 
-* Column 5: end position based on the precursor sequence 
-* Column 6: Distance score calculated by QuagmiR based on [Levenshtein edit distance](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples)
-* Column 7: strand: In this case we are mapping against precursor sequence therefore we leave it always as `+`.
-* Column 8: phase: Currently not relevant. This can be: `.`
-* Column 9: attributes:
-    * Name: mature miRNA name
-    * Parent: primary miRNA name
-    * sequence: sequence of the read
-    * genomic: chr:start-end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
-    * expression: number of counts
-    * number_of_paralogs: number of matching paralogs
+* _Column 1: seqID:_ precursor name
+* _Column 2: source:_ databases used (miRBase21, miRBase22)
+* _Column 3: type:_ Based on [sequence ontology](http://sequenceontology.org/browser/current_svn/term/SO:0002166) guidelines `ref_miRNA, isomiR`(SO:0002166 for ref_miRNA and SO:0002167 for isomiR)
+*_ Column 4: start_ position based on the precursor sequence 
+* _Column 5: end_ position based on the precursor sequence 
+* _Column 6: Distance score_ calculated by QuagmiR based on [Levenshtein edit distance](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/Output-documentation-and-examples)
+* _Column 7: strand:_ In this case we are mapping against precursor sequence therefore we leave it always as `+`.
+* _Column 8: phase:_ Currently not relevant. This can be: `.`
+* _Column 9: attributes:_
+    * _Name:_ mature miRNA name
+    * _Parent:_ primary miRNA name
+    * _sequence:_ sequence of the read
+    * _genomic:_ chr:start-end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
+    * _expression:_ number of counts
+    * _number_of_paralogs:_ number of matching paralogs
 
 
 
