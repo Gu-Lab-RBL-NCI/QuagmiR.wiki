@@ -11,10 +11,14 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 * Column 7: strand: In this case we are mapping against precursor sequence therefore we leave it always as `+`.
 * Column 8: phase: Currently not relevant. This can be: `.`
 * Column 9: attributes:
-    * Name:
-    * Name:
+    * Name: mature miRNA name
+    * Parent: primary miRNA name
+    * sequence: sequence of the read
+    * genomic: chr:start-end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
+    * expression: number of counts
+    * number_of_paralogs: number of matching paralogs
 
-end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
+
 
 ```
 seqID	source	type	start	end	score	strand	phase	attributes
