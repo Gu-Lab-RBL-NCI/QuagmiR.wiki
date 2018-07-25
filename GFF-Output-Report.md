@@ -11,8 +11,8 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 * Column 7: strand: In this case we are mapping against precursor sequence therefore we leave it always as `+`.
 * Column 8: phase: Currently not relevant. This can be: `.`
 * Column 9: attributes:
- ** Name:
- ** Name:
+    * Name:
+    * Name:
 
 end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
 
