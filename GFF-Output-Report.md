@@ -14,6 +14,7 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
 
 ```
+seqID	source	type	start	end	score	strand	phase	attributes
 hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGGGGGGATTTGTTGCATTAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
 hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCAATAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
 hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCATCAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
