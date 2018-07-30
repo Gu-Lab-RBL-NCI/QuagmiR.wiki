@@ -45,7 +45,9 @@ A python-based miRNA sequencing pipeline for isomiR quantification and analysis
   ```
 
 3. Edit the **config.yaml** file to change configuration options if needed (default values fine in most use cases):
-More information about [configuration parameters](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-configuration).
+
+_More information about [configuration parameters](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/QuagmiR-configuration)._
+
   ```
   # FILTERING
 min_ratio: -1 # to be set to -1 to switch off min_ratio filtering
