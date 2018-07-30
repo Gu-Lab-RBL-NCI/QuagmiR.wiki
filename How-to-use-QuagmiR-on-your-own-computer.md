@@ -40,25 +40,53 @@ A python-based miRNA sequencing pipeline for isomiR quantification and analysis
   >miRNA_name miRNA_motif
   miRNA_consensus_sequence
 
-  >passenger-shRNA-mir21-ORF59-5p-1 ACACCCTGGCCGGGT
+  >passenger-shRNA ACACCCTGGCCGGGT
   CCGACACCCTGGCCGGGTTGT
   ```
 
 3. Edit the **config.yaml** file to change configuration options if needed (default values fine in most use cases):
   ```
-  # DISPLAY
-  min_ratio: .001
-  min_read: 9
+  # FILTERING
+min_ratio: -1 # to be set to -1 to switch off min_ratio filtering
+min_read: -1 # to be set to -1 to switch off min_read filtering
+edit_distance_3p: -1 # to be set to -1 to switch off 3p filtering
+edit_distance_5p: -1 # to be set to -1 to switch off 5p filtering
 
-  display_summary: True
-  display_sequence_info: True
-  display_nucleotide_dist: True
+# DISPLAY
+display_summary: True
+display_sequence_info: True
+display_nucleotide_dist: True
+display_group_output: True
+display_expression: True
+display_distance_metric: True
 
-  # FUNCTION
-  destructive_motif_pull: False
+# AMBIGUOUS LETTERS
+ambiguous_letters: True
 
-  # INPUT
-  motif_consensus_file: 'motif-consensus.fa'
+# DESTRUCTIVE MOTIF PULL
+destructive_motif_pull: False
+
+# INPUT
+motif_consensus_file: 'motif_consensus_file.fa'
+
+# OUTPUT
+group_output_name: 'cohort1'
+
+# DISTANCE METRIC
+deletion_score: 1
+insertion_score: 1
+substitution_AG: 1 # transition
+substitution_GA: 1 # transition
+substitution_CT: 1 # transition
+substitution_TC: 1 # transition
+substitution_AT: 1 # transversion
+substitution_TA: 1 # transversion
+substitution_AC: 1 # transversion
+substitution_CA: 1 # transversion
+substitution_GC: 1 # transversion
+substitution_CG: 1 # transversion
+substitution_GT: 1 # transversion
+substitution_TG: 1 # transversion
   ```
 
 4. Run pipeline: `bash run.sh` or activate conda env and run `snakemake`
@@ -66,40 +94,6 @@ A python-based miRNA sequencing pipeline for isomiR quantification and analysis
 ## Update
 Run the commands ```git reset --hard``` and ```git pull```.
 
-## Additional information
-Quagmir skips any read not regarded as an isomir of the miRNA to which it was matched. Skipped reads are reported in the run log found in the logs folder.
-
-Currently, Quagmir by default skips reads that:
-
-(1) Have non-templated trimming and tailing combinations on the 5' end
-
-**Biologically, 5' modifications are very rare/non-existent. QuagmiR removes reads
-that supposedly have these modifications while keeping reads that are a result of an
-imprecise cleavage. However, QuagmiR keeps potentially 'fake' (false positive) isomirs that
-have non-templated modifications beyond the extent of the provided consensus
-miRNA.**
-
-(2) Have a mutation 3nt from the consensus end (shares rest of end)
-
-**Most likely to be sequencing errors rather than trimming/tailing if 3nt or
-more are tailed that match the canonical sequence (1/4^3 = 1.5%).
-
-Quagmir also has an optional flag (off by default) to skip reads that:
-
-(3) Were reported to be an isomir of a previously reported miRNA
-
-**Biologically, a read can only belong to one miRNA**
 
 ## Notes
 Collapsing the sample fastq files has the longest runtime. But once the samples are collapsed, rerunning the pipeline will be much faster as the files will not be recollapsed.
-
-To save time you may consider excluding the distance metric (weighted-levenstein distance) which is calculated on group results.
-
-Output will be a **sample.fastq.results.txt** file for each sample in the **results/** folder and grouped results if multiple files are provided. All resulting files are in tabular (TSV) format.
-
-## Planned features
-- Have a provided primary miRNA transcript for each miRNA either in
-motif-consensus as well as gen-uniq-subseq, or have it pre-provided in local
-files. Then implement features to smartly filter out reads that are not
-isomiRs of a miRNA because they have statistically improbable behavior (e.g
-5p non-templating addition) or sequencing errors.
