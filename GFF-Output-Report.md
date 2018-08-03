@@ -11,6 +11,7 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 * _**Column 7**: strand:_ In this case we are mapping against precursor sequence therefore we leave it always as `+`.
 * _**Column 8:** phase:_ Currently not relevant. This can be: `.`
 * _**Column 9:** attributes:_
+    *_UID:_ (R): unique ID based on sequence like [MINTplates](https://github.com/TJU-CMC-Org/MINTmap/tree/master/MINTplates): eg. isomiRNA-22-RKREZNPN1 .
     * _Name:_ mature miRNA name
     * _Parent:_ primary miRNA name
     * _sequence:_ sequence of the read
