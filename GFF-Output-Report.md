@@ -25,18 +25,18 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 ## source-ontology: miRBase v21 doi:10.25504/fairsharing.hmgte8
 ## COLDATA: file_name
 seqID	source	type	start	end	score	strand	phase	attributes
-hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGGGGGGATTTGTTGCATTAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
-hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCAATAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
-hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCATCAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
-hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCATTGC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
-hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;sequence=GGGTGGGGATTTGTTGCTTTAC;genomic=chrX:134169446-134169468;expression=1;number_of_paralogs=1
-hsa-mir-19b-2	miRBase21	SO:0002166	61	84	0.0	+	.	Name=hsa-miR-19b-3p-1-2;Parent=hsa-mir-19b-2;sequence=TGTGCAAATCCATGCAAAACTGA;genomic=chrX:134169632-134169655;expression=1;number_of_paralogs=2
-hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;sequence=CAAAGTGCTCATAGTGCAAGTAG;genomic=chrX:134169714-134169737;expression=1;number_of_paralogs=1
-hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;sequence=CAAAGTGCTCATAGTGCAGGTGG;genomic=chrX:134169714-134169737;expression=1;number_of_paralogs=1
-hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;sequence=CAGAGTGCTCATAGTGCAGGTAG;genomic=chrX:134169714-134169737;expression=1;number_of_paralogs=1
-hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;sequence=ACAGTAGTATGGGCACTTCCAG;genomic=chrX:134169752-134169774;expression=1;number_of_paralogs=1
-hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;sequence=ACTGTAGTATGGGCACTTCCAA;genomic=chrX:134169752-134169774;expression=1;number_of_paralogs=1
-hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;sequence=ATTGTAGTATGGGCACTTCCAG;genomic=chrX:134169752-134169774;expression=1;number_of_paralogs=1
-hsa-mir-18b	miRBase21	SO:0002167	48	70	1.0	+	.	Name=hsa-miR-18b-3p;Parent=hsa-mir-18b;sequence=CGCCCTAAATGCCCCTTCTGGC;genomic=chrX:134169989-134170011;expression=1;number_of_paralogs=1
-hsa-mir-18b	miRBase21	SO:0002167	48	70	1.0	+	.	Name=hsa-miR-18b-3p;Parent=hsa-mir-18b;sequence=TTCCCTAAATGCCCCTTCTGGC;genomic=chrX:134169989-134170011;expression=1;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	UID=isomiRNA-22-RKREZNPN1;Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169446-134169468;sequence=GGGGGGGGATTTGTTGCATTAC;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	UID=isomiRNA-22-R4REZNPE1;Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169446-134169468;sequence=GGGTGGGGATTTGTTGCAATAC;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	UID=isomiRNA-22-R4REZNPM1;Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169446-134169468;sequence=GGGTGGGGATTTGTTGCATCAC;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	UID=isomiRNA-22-R4REZNPNM;Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169446-134169468;sequence=GGGTGGGGATTTGTTGCATTGC;number_of_paralogs=1
+hsa-mir-92a-2	miRBase21	SO:0002167	8	30	1.0	+	.	UID=isomiRNA-22-R4REZNQZ1;Name=hsa-miR-92a-2-5p;Parent=hsa-mir-92a-2;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169446-134169468;sequence=GGGTGGGGATTTGTTGCTTTAC;number_of_paralogs=1
+hsa-mir-19b-2	miRBase21	SO:0002166	61	84	0.0	+	.	UID=isomiRNA-23-9VBMJVBD0L;Name=hsa-miR-19b-3p-1-2;Parent=hsa-mir-19b-2;Filter=PASS;Hits=2;Expression=1;Genomic=chrX:134169632-134169655;sequence=TGTGCAAATCCATGCAAAACTGA;number_of_paralogs=2
+hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	UID=isomiRNA-23-20X9H3P00H;Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169714-134169737;sequence=CAAAGTGCTCATAGTGCAAGTAG;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	UID=isomiRNA-23-20X9H3PK04;Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169714-134169737;sequence=CAAAGTGCTCATAGTGCAGGTGG;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	5	28	1.0	+	.	UID=isomiRNA-23-J0X9H3PK0H;Name=hsa-miR-20b-5p;Parent=hsa-mir-20b;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169714-134169737;sequence=CAGAGTGCTCATAGTGCAGGTAG;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	UID=isomiRNA-22-031QRFNRH;Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169752-134169774;sequence=ACAGTAGTATGGGCACTTCCAG;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	UID=isomiRNA-22-EW1QRFNRF;Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169752-134169774;sequence=ACTGTAGTATGGGCACTTCCAA;number_of_paralogs=1
+hsa-mir-20b	miRBase21	SO:0002167	43	65	1.0	+	.	UID=isomiRNA-22-IW1QRFNRH;Name=hsa-miR-20b-3p;Parent=hsa-mir-20b;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169752-134169774;sequence=ATTGTAGTATGGGCACTTCCAG;number_of_paralogs=1
+hsa-mir-18b	miRBase21	SO:0002167	48	70	1.0	+	.	UID=isomiRNA-22-LRUEPRYYM;Name=hsa-miR-18b-3p;Parent=hsa-mir-18b;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169989-134170011;sequence=CGCCCTAAATGCCCCTTCTGGC;number_of_paralogs=1
+hsa-mir-18b	miRBase21	SO:0002167	48	70	1.0	+	.	UID=isomiRNA-22-YRUEPRYYM;Name=hsa-miR-18b-3p;Parent=hsa-mir-18b;Filter=PASS;Hits=1;Expression=1;Genomic=chrX:134169989-134170011;sequence=TTCCCTAAATGCCCCTTCTGGC;number_of_paralogs=1
  ```
