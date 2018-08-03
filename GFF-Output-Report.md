@@ -11,12 +11,15 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 * _**Column 7**: strand:_ In this case we are mapping against precursor sequence therefore we leave it always as `+`.
 * _**Column 8:** phase:_ Currently not relevant. This can be: `.`
 * _**Column 9:** attributes:_
-    *_UID:_ (R): unique ID based on sequence like [MINTplates](https://github.com/TJU-CMC-Org/MINTmap/tree/master/MINTplates): eg. isomiRNA-22-RKREZNPN1 .
+    
+    *_UID:_ (R): unique ID based on [MINTplates](https://github.com/TJU-CMC-Org/MINTmap/tree/master/MINTplates) sequences following such structure isomiRNA-length-unique_sequence_code (eg. isomiRNA-22-RKREZNPN1
     * _Name:_ mature miRNA name
     * _Parent:_ primary miRNA name
+    * _Fliter:_ PASS/REJECT (current version only reports PASS sequences)
+    * _Hits:_ Number of matching locations in the database
+    * _Expression:_ number of counts
+    * _Genomic:_ chr:start-end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
     * _sequence:_ sequence of the read
-    * _genomic:_ chr:start-end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
-    * _expression:_ number of counts
     * _number_of_paralogs:_ number of matching paralogs
 
 
