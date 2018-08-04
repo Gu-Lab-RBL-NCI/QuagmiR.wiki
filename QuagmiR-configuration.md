@@ -61,7 +61,23 @@ In order to increase the sensitivity to RNA editing events that may happen in th
 The function `destructive_motif_pull` when `True` allows to assign reads that match for more than one motif to the one that presents the least distance to the full miRNA sequence.
 
 ## INPUT
-The `motif_consensus_file:'motif-consensus.fa'` established the input references that will be taken by QuagmiR to perform the sequence motif pull and posterior isomiR analysis. 
+
+The default pathway to access the input files can be edited using the following field:
+```
+data: 'data' # path to folder containing input files
+```
+
+The `motif_consensus_file:` establishes the input references that will be taken by QuagmiR to perform the sequence motif pull and posterior isomiR analysis. 
+```
+motif_consensus_file: 'motif-consensus.fa'
+```
+
+The `reference_file:` is required by QuagmiR to establish the hairpin and coordinates needed in the generation of the [GFF report](https://github.com/Gu-Lab-RBL-NCI/QuagmiR/wiki/GFF-Output-Report). `mirbase_version:` and `source_ontology:` are onely required to fill the text field displayed at the header of the GFF report. 
+```
+reference_file: 'miRBase21-master.tsv'
+mirbase_version: '21' # version of miRBase being used for reference files
+source_ontology: 'miRBase v21 doi:10.25504/fairsharing.hmgte8'
+```
 
 ## OUTPUT
 The `group_output_name:` allows the user to aggregate results from multiple samples into a single report file. By default the name of this aggregated file is set to `cohort1`.
