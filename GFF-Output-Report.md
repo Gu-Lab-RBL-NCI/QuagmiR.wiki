@@ -16,16 +16,16 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
     * _Name:_ mature miRNA name
     * _Parent:_ primary miRNA name
     * _Variant:_ Categorical types describing the gain and loss of nucleotides (adapted from isomiR-SEA)
-        * iso_5p Categorical types describing the gain and loss of nucleotides (adapted from isomiR-SEA)
-        * iso_3p Categorical types describing the gain and loss of nucleotides (adapted from isomiR-SEA)
-    * _Fliter:_ PASS/REJECT (current version only reports PASS sequences)
+        * iso_5p: gain/loss if nucleotides on the 5' end
+        * iso_3p: gain/loss if nucleotides on the 3' end
     * _Hits:_ Number of matching locations in the database
-    * _Expression:_ number of counts
     * _Genomic:_ chr:start-end genomic position as indicated by QuagmiR (reference genome: GRCh38/hg38)
+    * _Expression:_ number of counts
+    * _Fliter:_ PASS/REJECT (current version only reports PASS sequences)
     * _sequence:_ sequence of the read
     * _number_of_paralogs:_ number of matching paralogs
 
-
+## Example
 
 ```
 ## VERSION: 1.0
