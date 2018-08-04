@@ -13,7 +13,7 @@ _In an effort to integrate QuagmiR outputs with the guidelines provided by the [
 * _**Column 9:** attributes:_
     
 
-    *_UID:_ unique ID based on [MINTplates](https://github.com/TJU-CMC-Org/MINTmap/tree/master/MINTplates) sequences following such structure isomiRNA-length-unique_sequence_code (eg. isomiRNA-22-RKREZNPN1
+    * _UID:_ unique ID based on [MINTplates](https://github.com/TJU-CMC-Org/MINTmap/tree/master/MINTplates) sequences following such structure isomiRNA-length-unique_sequence_code (eg. isomiRNA-22-RKREZNPN1)
     * _Name:_ mature miRNA name
     * _Parent:_ primary miRNA name
     * _Variant:_ Categorical types describing the gain and loss of nucleotides (adapted from isomiR-SEA)
