@@ -13,6 +13,7 @@
 * [[Scripts to generate motif files|Running-script-to-generate-unique-motifs-from-miRBase]]
 * [[QuagmiR on local machines|How-to-use-QuagmiR-on-your-own-computer]]
 * [[QuagmiR on Biowulf|QuagmiR-on-Biowulf]]
+* [[QuagmiR Docker images|QuagmiR-Docker-images]]
 
 
 ### QuagmiR steps
