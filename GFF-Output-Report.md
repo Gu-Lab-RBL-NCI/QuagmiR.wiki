@@ -1,6 +1,6 @@
 _In an effort to integrate QuagmiR outputs with the guidelines provided by the [miRTop community](https://github.com/miRTop), we have incorporated in the reports an output in the [mirGFF3](https://github.com/miRTop/mirGFF3/blob/master/definition.md) format._
 
-The generation of the GFF report requires the use of `miRBase21-master.tsv` as a reference file.
+The generation of the GFF report requires the use of `miRBase21-master.tsv` as a [reference file].
 
 ## Columns
 
@@ -51,3 +51,6 @@ hsa-mir-92a-1	miRBase21	SO:0002166	47	69	0.0	+	.	UID=isomiRNA-22-VY2ZSR67N; Name
 hsa-mir-92a-1	miRBase21	SO:0002167	47	68	1.0	+	.	UID=isomiRNA-21-VY2ZSR670; Name=hsa-miR-92a-3p-1-2; Parent=hsa-mir-92a-1; Variant=iso_3p:-1; Hits=2; Genomic=chr13:91351261-91351282; Expression=2; Filter=Pass; sequence=TATTGCACTTGTCCCGGCCTG; number_of_paralogs=2
 hsa-mir-92a-1	miRBase21	SO:0002167	47	70	1.0	+	.	UID=isomiRNA-23-VY2ZSR670B; Name=hsa-miR-92a-3p-1-2; Parent=hsa-mir-92a-1; Variant=iso_3p:+1; Hits=2; Genomic=chr13:91351261-91351284; Expression=1; Filter=Pass; sequence=TATTGCACTTGTCCCGGCCTGTA; number_of_paralogs=2
  ```
+
+## GFF Reference File
+`miRBase21-master.tsv`
