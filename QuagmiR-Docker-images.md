@@ -3,3 +3,8 @@ Docker images of QuagmiR are designed to make it easier to create, deploy, and r
 QuagmiR Docker images can be found at:
 * [Dockstore](https://dockstore.org/containers/images.sbgenomics.com/nikola_tesic/quagmir)
 * [Docker Hub](https://hub.docker.com/r/tesic/quagmir/)
+
+### More information:
+* [Installation](https://docs.docker.com/v17.09/engine/installation/)
+* [Get Started](https://docs.docker.com/v17.09/get-started/)
+* [CGC - Docker Basics](https://docs.cancergenomicscloud.org/docs/docker-basics)
