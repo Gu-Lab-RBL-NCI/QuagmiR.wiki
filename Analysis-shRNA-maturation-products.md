@@ -1,5 +1,5 @@
 (coming soon)
 
-***
 
-![](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/shRNA-designs.png){:height="50%" width="50%"}
+
+![](https://raw.githubusercontent.com/Gu-Lab-RBL-NCI/QuagmiR/master/doc/shRNA-designs.png?v=4&s=200)
