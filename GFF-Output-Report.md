@@ -1,6 +1,6 @@
 _In an effort to integrate QuagmiR outputs with the guidelines provided by the [miRTop community](https://github.com/miRTop), we have incorporated in the reports an output in the [mirGFF3](https://github.com/miRTop/mirGFF3/blob/master/definition.md) format._
 
-The generation of the GFF report requires the use of `miRBase21-master.tsv` as a [reference file].
+The generation of the GFF report requires the use of `miRBase21-master.tsv` as a [reference file](GFF-Output-Report#example).
 
 ## Columns
 
