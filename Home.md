@@ -15,7 +15,7 @@
 * [[QuagmiR Docker images|QuagmiR-Docker-images]]
 
 ### QuagmiR Tutorials
-* Analysis shRNA maturation products (coming soon)
+* [[Analysis shRNA maturation products (coming soon)|Analysis-shRNA-maturation-products]]
 * Analysis of 3' modifications (coming soon)
 
 
