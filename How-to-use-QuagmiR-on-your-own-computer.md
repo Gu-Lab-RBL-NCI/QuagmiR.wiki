@@ -94,7 +94,7 @@ substitution_TG: 1 # transversion
 
 4. Run pipeline: 
 `bash run.sh` 
-or activate conda env `source activate quagmir` and run `snakemake`
+or activate conda env with `source activate quagmir` and run `snakemake`
 
 ## Update
 Run the commands ```git reset --hard``` and ```git pull```.
